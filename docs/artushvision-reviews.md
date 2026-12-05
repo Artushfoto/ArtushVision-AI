@@ -13,11 +13,25 @@ description: "See what professional photographers, stock contributors, and creat
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "5.0",
-    "reviewCount": "8",
+    "reviewCount": "9",
     "bestRating": "5",
     "worstRating": "1"
   },
   "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Steven Heap (BackyardSilver)"
+      },
+      "datePublished": "2026-12-05",
+      "reviewBody": "As regular readers know, I have made ArtushVision AI the center of my keywording strategy... But over the past few weeks, I've realized that it can solve yet another metadata issue for my portfolio site and blog with a fast, repeatable routine that takes care of filenames, metadata, and WebP conversion in one pass. You choose the size and compression, and Artush handles the WebP creation, carries the embedded XMP title and description straight over into the new container, and names each file using the hyphenated title... I only ever recommend software that has earned a permanent spot in my own daily workflow.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5"
+      }
+    },
     {
       "@type": "Review",
       "author": {
@@ -231,6 +245,18 @@ h1 { text-align: center; }
 ## 📝 Featured Editorial & Blog Reviews
 
 <div class="review-container">
+
+  <!-- Review Card - Steven Heap (BackyardSilver) - December 5, 2026 -->
+  <article class="review-card">
+    <div class="review-header">
+      <div class="reviewer-info">
+        <h3>Steven Heap (BackyardSilver)</h3>
+        <p class="reviewer-role">Professional Stock Photographer & Blogger • December 5, 2026</p>
+      </div>
+    </div>
+    <blockquote class="review-quote">"As regular readers know, I have made ArtushVision AI the center of my keywording strategy... But over the past few weeks, I've realized that it can solve yet another metadata issue for my portfolio site and blog with a fast, repeatable routine that takes care of filenames, metadata, and WebP conversion in one pass. You choose the size and compression, and Artush handles the WebP creation, carries the embedded XMP title and description straight over into the new container, and names each file using the hyphenated title... I only ever recommend software that has earned a permanent spot in my own daily workflow."</blockquote>
+    <a href="https://backyardsilver.com/image-seo-fine-art-photographers-lightroom-webp/" target="_blank" rel="noopener noreferrer" class="review-link" title="Read Steven Heap's Lightroom-to-WebP Image SEO workflow guide">Read Lightroom-to-WebP Image SEO Workflow &rarr;</a>
+  </article>
 
   <!-- Review Card - Steven Heap (BackyardSilver) - October 1, 2026 -->
   <article class="review-card">
