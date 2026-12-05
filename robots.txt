@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /docs/thankyou.html
 
-Sitemap: https://vision.artushfoto.eu/sitemap.xml
+Sitemap: https://vision.artushfoto.eu/sitemap-vision.xml

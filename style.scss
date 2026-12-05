@@ -2,57 +2,349 @@
 ---
 @import "jekyll-theme-primer";
 
+// Skrytí výchozího Primer headeru a footeru (nenarušuje naši horní <nav class="av-topnav">)
+header, .page-header, .site-header, footer, .site-footer, .footer {
+  display: none !important;
+}
+
+// --------------------------------------------------------
+// HORNÍ STICKY NAVIGAČNÍ LIŠTA
+// --------------------------------------------------------
+.av-topnav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #d0d7de;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+}
+
+.av-topnav-inner {
+  max-width: 1012px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.av-brand {
+  font-weight: 700;
+  font-size: 16px;
+  color: #1e2935 !important;
+  text-decoration: none !important;
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+}
+
+.av-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.av-nav-links a {
+  color: #24292f !important;
+  text-decoration: none !important;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.av-nav-links a:hover {
+  color: #0969da !important;
+}
+
+.av-nav-cta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.av-nav-btn {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none !important;
+  transition: opacity 0.15s ease;
+}
+
+.av-nav-btn:hover {
+  opacity: 0.9;
+}
+
+.av-nav-btn-dl {
+  background-color: #0969da;
+  color: #ffffff !important;
+}
+
+.av-nav-btn-buy {
+  background-color: #2ea44f;
+  color: #ffffff !important;
+}
+
 // --------------------------------------------------------
 // DESIGN HLAVNÍHO NADPISU (Tmavá karta ladící s bannerem)
 // --------------------------------------------------------
 .markdown-body h1 {
-    text-align: center;
-    color: #ffffff;                        // Čistě bílý text
-    font-size: 34px;
-    font-weight: 600;
-    letter-spacing: -0.5px;
-    line-height: 1.3;
-    
-    // Tmavě modré pozadí podle banneru (s velmi jemným prostorovým přechodem)
-    background: linear-gradient(145deg, #2a3746 0%, #1e2935 100%);
-    padding: 30px 24px;
-    margin-top: 20px;
-    margin-bottom: 35px;
-    border-radius: 12px;
-    border: 1px solid #141c24;             // Tmavé nenápadné ohraničení
-    border-bottom: 4px solid #0969da;      // Svítivě modrá spodní linka pro ostrý kontrast
-    
-    // Upravený stín pro tmavé téma (trochu výraznější, aby nezanikl na bílé stránce)
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15), 
-                0 10px 15px -3px rgba(0, 0, 0, 0.1);
-                
-    // Plynulá animace při najetí myší
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+  background: linear-gradient(145deg, #2a3746 0%, #1e2935 100%);
+  padding: 30px 24px;
+  margin-top: 20px;
+  margin-bottom: 35px;
+  border-radius: 12px;
+  border: 1px solid #141c24;
+  border-bottom: 4px solid #0969da;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15),
+              0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-// --------------------------------------------------------
-// HOVER EFEKT (Karta se při najetí myší lehce "vznese")
-// --------------------------------------------------------
 .markdown-body h1:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 20px -5px rgba(9, 105, 218, 0.3), 
-                0 8px 10px -6px rgba(9, 105, 218, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px -5px rgba(9, 105, 218, 0.3),
+              0 8px 10px -6px rgba(9, 105, 218, 0.2);
 }
 
-// Styl pro modrý klikací odkaz uvnitř H1 (světlejší modrá z tmavého režimu GitHubu)
 .markdown-body h1 a.home-link {
-    color: #58a6ff !important; 
-    text-decoration: none;
+  color: #58a6ff !important;
+  text-decoration: none;
 }
 
 .markdown-body h1 a.home-link:hover {
-    text-decoration: underline; 
+  text-decoration: underline;
+}
+
+.markdown-body h2 {
+  text-align: left;
 }
 
 // --------------------------------------------------------
-// DESIGN PODNADPISŮ V TEXTU (H2)
+// SDÍLENÉ KOMPONENTY (Screenshoty, tlačítka, boxy, vyhledávání)
 // --------------------------------------------------------
-// Zajištění, že tvé podnadpisy H2 budou zarovnané vlevo
-.markdown-body h2 {
-    text-align: left;
+.screenshot-link {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  text-decoration: none;
+}
+
+.screenshot-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #333;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.screenshot-img:hover {
+  opacity: 0.96;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  text-decoration: none !important;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+  box-sizing: border-box;
+}
+
+.btn-primary {
+  color: #ffffff !important;
+  background-color: #0969da;
+  border: 1px solid rgba(27, 31, 36, 0.15);
+}
+
+.btn-primary:hover {
+  background-color: #0858b9;
+}
+
+.btn-success {
+  color: #ffffff !important;
+  background-color: #2ea44f;
+  border: 1px solid rgba(27, 31, 36, 0.15);
+}
+
+.btn-success:hover {
+  background-color: #2c974b;
+}
+
+.update-badge {
+  display: inline-block;
+  background-color: #2ea44f;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.notice-box {
+  background: #f6f8fa;
+  border: 1px solid #d0d7de;
+  border-left: 4px solid #0969da;
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+// FlexSearch dokumentační vyhledávání
+#flex-search-container {
+  max-width: 500px;
+  margin: 25px auto;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+}
+
+#flex-search-input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 14px;
+  line-height: 20px;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
+  border: 1px solid #d0d7de;
+  background-color: #f6f8fa;
+  color: #24292f;
+}
+
+#flex-search-input::placeholder {
+  color: #57606a;
+  opacity: 1;
+}
+
+#flex-search-input:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #0969da;
+  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
+}
+
+#flex-results-container {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  border-radius: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+  z-index: 100;
+  max-height: 300px;
+  overflow-y: auto;
+  display: none;
+  background-color: #ffffff;
+  border: 1px solid #d0d7de;
+  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
+}
+
+#flex-results-container li {
+  border-bottom: 1px solid #d0d7de;
+}
+
+#flex-results-container li:last-child {
+  border-bottom: none;
+}
+
+#flex-results-container li a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #24292f;
+  transition: background-color 0.1s, color 0.1s;
+}
+
+#flex-results-container li a:hover {
+  background-color: #0969da;
+  color: #ffffff;
+}
+
+#flex-results-container .no-results-msg {
+  padding: 12px 16px;
+  color: #57606a;
+  font-style: italic;
+  font-size: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .av-topnav {
+    background-color: rgba(13, 17, 23, 0.94);
+    border-bottom-color: #30363d;
+  }
+  .av-brand {
+    color: #f0f6fc !important;
+  }
+  .av-nav-links a {
+    color: #c9d1d9 !important;
+  }
+  .av-nav-links a:hover {
+    color: #58a6ff !important;
+  }
+  .notice-box {
+    background: #161b22;
+    border-color: #30363d;
+    border-left-color: #58a6ff;
+    color: #c9d1d9;
+  }
+  #flex-search-input {
+    border: 1px solid #30363d;
+    background-color: #0d1117;
+    color: #c9d1d9;
+  }
+  #flex-search-input::placeholder {
+    color: #8b949e;
+  }
+  #flex-search-input:focus {
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
+  }
+  #flex-results-container {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
+  }
+  #flex-results-container li {
+    border-bottom: 1px solid #21262d;
+  }
+  #flex-results-container li a {
+    color: #c9d1d9;
+  }
+  #flex-results-container li a:hover {
+    background-color: #1f6feb;
+    color: #ffffff;
+  }
+  #flex-results-container .no-results-msg {
+    color: #8b949e;
+  }
+}
+
+@media (max-width: 720px) {
+  .av-topnav-inner {
+    justify-content: center;
+  }
 }

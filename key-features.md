@@ -1,153 +1,13 @@
 ---
 title: "Key Features"
-description: "Master the Getty Images ESP Controlled Vocabulary. Desktop AI Microstock Tagger with 100% Private Local AI & Getty ESP Optimizer."
+description: "Overview of ArtushVision AI: Private Local & Cloud AI, Market Intelligence, Getty ESP Optimizer, Web Export (WebP/AVIF), SEO Renaming, and FTP uploads."
 ---
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-h1 { text-align: center; }
 
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  margin: 20px auto;
-  max-width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: opacity 0.2s;
-}
-.screenshot-img:hover {
-  opacity: 0.95;
-}
+# ArtushVision AI (v2026.1.30) – Desktop AI Microstock Workstation, Market Intelligence & Web Export
 
-/* GitHub Téma vyhledávacího komponentu (Světlý i Tmavý režim) */
-#flex-search-container {
-  max-width: 500px;
-  margin: 25px auto;
-  position: relative;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
+**ArtushVision AI** is a native desktop application designed to handle thousands of high-resolution photos and videos. It gives you total control over your metadata, writes directly to XMP/IPTC sidecars and video containers, exports web-optimized images, and automates multi-agency FTP distribution.
 
-#flex-search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
-  border: 1px solid #d0d7de;
-  background-color: #f6f8fa;
-  color: #24292f;
-}
-
-#flex-search-input::placeholder {
-  color: #57606a;
-  opacity: 1;
-}
-
-#flex-search-input:focus {
-  outline: none;
-  background-color: #ffffff;
-  border-color: #0969da;
-  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
-}
-
-#flex-results-container {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  border-radius: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 8px 0 0 0;
-  z-index: 100;
-  max-height: 300px;
-  overflow-y: auto;
-  display: none;
-  background-color: #ffffff;
-  border: 1px solid #d0d7de;
-  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-}
-
-#flex-results-container li {
-  border-bottom: 1px solid #d0d7de;
-}
-
-#flex-results-container li:last-child {
-  border-bottom: none;
-}
-
-#flex-results-container li a {
-  display: block;
-  padding: 12px 16px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: #24292f;
-  transition: background-color 0.1s, color 0.1s;
-}
-
-#flex-results-container li a:hover {
-  background-color: #0969da;
-  color: #ffffff;
-}
-
-#flex-results-container .no-results-msg {
-  padding: 12px 16px;
-  color: #57606a;
-  font-style: italic;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  #flex-search-input {
-    border: 1px solid #30363d;
-    background-color: #0d1117;
-    color: #c9d1d9;
-  }
-  #flex-search-input::placeholder {
-    color: #8b949e;
-  }
-  #flex-search-input:focus {
-    border-color: #58a6ff;
-    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
-  }
-  #flex-results-container {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
-  }
-  #flex-results-container li {
-    border-bottom: 1px solid #21262d;
-  }
-  #flex-results-container li a {
-    color: #c9d1d9;
-  }
-  #flex-results-container li a:hover {
-    background-color: #1f6feb;
-    color: #ffffff;
-  }
-  #flex-results-container .no-results-msg {
-    color: #8b949e;
-  }
-}
-</style>
-</div>
-
-## ArtushVision AI v1.10 Released – Desktop AI Microstock Tagger with 100% Private Local AI & Getty ESP Optimizer
-
-**ArtushVision AI** is a native desktop application designed to handle thousands of high-resolution photos and videos. It gives you total control over your metadata, writes directly to XMP/IPTC sidecars, and automates multi-agency FTP distribution.
-
-With the release of **v1.10**, we are introducing full offline autonomy via Ollama and a dedicated Getty Images Controlled Vocabulary engine.
+With **v2026.1.30**, ArtushVision AI brings together 100% private offline AI via Ollama, built-in Market Intelligence, a Getty Images ESP Controlled Vocabulary Resolver, **Export for Web (WebP, AVIF, JPEG, PNG)**, **SEO File Renaming**, and the **Alamy Supertagger Chrome Extension**.
 
 Try the [**fully functional trial version**](https://vision.artushfoto.eu/docs/download-purchase.html#download-artushvision-ai-windows-setup--portable). It has no time limits and provides access to all premium features, limited only by the number of processed photos per application launch.
 
@@ -158,7 +18,7 @@ Want to see how ArtushVision AI performs in a real professional microstock workf
 
 ---
 
-### Key Features & Functionality
+## Key Features & Functionality
 
 *   **Versatile AI Engine Modes & Customization**
     *   **Cloud AI:** High-speed cloud processing via OpenRouter (gemini-2.5-flash-lite, GPT-4o, Claude 3.5 Sonnet ...). You maintain full control over your API usage through a **Built-in OpenRouter Dashboard**, allowing you to monitor token costs directly within the app and pay only raw API prices with total transparency.
@@ -167,9 +27,13 @@ Want to see how ArtushVision AI performs in a real professional microstock workf
     *   **2-Pass Local AI:** Deep offline synthesis. A local Vision model reads the pixels, then a second specialized text model formats a perfect JSON completely offline.
     *   **Customizable AI Prompts:** Tailor the program exactly to your unique needs. Modify system prompts to guide the AI's descriptive style, enforce specific keyword structures, or adapt to your specific photography niche.
 
-*   **Getty Images Optimizer (Master ESP Tool)**
-    *   **Near-Perfect Acceptance:** Map your tags against a built-in Master Dictionary of 9,867+ approved terms using a dedicated Vision Model followed by a Text Model pass.
-    *   **Interactive Getty Resolver:** Available for both Single and Batch modes with visual context highlighting and term splitting.
+*   **[Market Intelligence & Commercial SEO](/docs/microstock-seo-sales-engine.html)**
+    *   **Selling Score & Bestseller GAP Analysis:** Evaluate your metadata against real marketplace demand, uncover missing buyer-intent phrases, and prioritize high-converting keywords.
+    *   **Quick Wins & Strategic SEO Sort:** Reorder keywords intelligently to maximize commercial visibility and verify locations or species with factual checks.
+
+*   **[Getty Images Optimizer (Master ESP Tool)](/docs/getty-images-esp-metadata-optimizer.html)**
+    *   **Near-Perfect Acceptance:** Map your tags against a built-in Master Dictionary of 9,867+ approved terms using Cloud AI or 100% offline **Local Semantics**.
+    *   **Interactive Getty Resolver:** Available for both Single and Batch modes with visual context highlighting, term splitting, **Quick Stamp Mode (`Ctrl+Click`)**, **`Shift+Click`** range selection, and **Bulk Drag & Drop**.
     *   **Semantic AI Disambiguation:** The AI analyzes image context to solve homonyms (e.g., automatically distinguishing a "crane" bird from a "crane" construction machine).
     *   **Non-Destructive Workflow:** Original metadata remains untouched; optimized terms are safely stored in separate XMP metadata.
 
@@ -177,16 +41,18 @@ Want to see how ArtushVision AI performs in a real professional microstock workf
     *   **Intuitive Drag & Drop Keywords:** Seamlessly drag and drop keyword bubbles to reorder them (vital for Adobe Stock top 10 priority weighting) or drag selected keywords directly between different photos in the grid.
     *   **Advanced Batch Metadata Application:** Select multiple files to bulk-add, overwrite, or clear Title, Description, and Keywords simultaneously. 
     *   **Smart Append Sync:** Type a keyword into a selection of hundreds of photos—the app injects it in real-time without wiping or overwriting their unique existing tags.
-    *   **Interactive Integrated Map:** A built-in map module allows you to visually verify extracted GPS coordinates running the reverse geocoding.
+    *   **Interactive Integrated Map & GPS Management:** Visually verify extracted GPS coordinates, add, adjust, or remove GPS data directly in the app, import **GPX tracks**, and leverage automatic **`{nearby_landmarks}`** context for accurate travel and editorial tagging.
     *   **Lightning-Fast Copy & Paste:** Use dedicated shortcuts to copy entire metadata blocks (or specific fields) from one master image and paste them across an entire batch.
     *   **Metadata Templates:** Save and load custom metadata presets for recurring shoots or specific studio setups.
 
 *   **Global Distribution & Smart FTP Suite**
     *   **Multi-Server Batch Uploads with Multi-Threading:** Configure individual thread limits per agency to prevent connection blocks (`421 Too many connections`).
     *   **1-Click Automated CSV Upload:** The app generates a temporary, agency-specific CSV with matching category IDs, uploads it alongside your media, and automatically purges it from your drive.
-    *   **Universal Category Mapping:** Pre-configured and easily adjustable category mapping for Adobe Stock, Shutterstock, and other major microstock agencies.
+    *   **Universal Category Mapping & Agency Presets:** Pre-configured FTP presets, CSV templates, and category mapping for Adobe Stock, Shutterstock, Alamy, Canva, 123RF, Magnific/Freepik, Motion Elements, Pond5, Depositphotos, Dreamstime, and Envato.
+    *   **Smart FTP Pre-Check & Upload Tracking:** Automatically warns about unsaved changes, alphabetical A–Z keyword order, or agency limits before upload, and tracks submission gaps across agencies.
     *   **FTP Status Badges:** Successful uploads write micro-badges directly into XMP metadata for persistent tracking.
     *   **Custom FTP Profiles:** Create specialized configurations (e.g., "Stock Photo", "Editorial").
+    *   **[Alamy Supertagger & CSV Autofill (Chrome Extension)](/docs/alamy-supertagger.html):** Pair your Alamy CSV exports with our companion Chrome extension to autofill titles, descriptions, keywords, categories, and mark Top 10 Supertags inside Alamy Image Manager automatically.
 
 *   **Advanced Interface & Portfolio Organization**
     *   **Blazing-Fast Image Grid:** Displays Titles, Descriptions, and Keywords directly below every card. Includes comprehensive Thumbnail Badges (GPS, XMP, ORIG, RAW, VIDEO, GETTY, FTP, CAT).
@@ -196,7 +62,8 @@ Want to see how ArtushVision AI performs in a real professional microstock workf
     *   **Absolute Priority AI Hints:** Force the AI to treat your manual hints (obscure locations, Latin species) as absolute facts, completely eliminating hallucinations.
     *   **Flat View:** Toggle a unified, continuous list view for all loaded subfolders simultaneously.
 
-*   **Universal Metadata Compatibility:** 100% compliant with standard EXIF, IPTC, and XMP schemas. Your data is written safely to sidecars or directly embedded, ensuring seamless round-trip interoperability with industry-standard software like Adobe Lightroom, Bridge, Zoner Pand Capture One
+*   **Universal Metadata Compatibility:** 100% compliant with standard EXIF, IPTC, and XMP schemas. Your data is written safely to sidecars or directly embedded, ensuring seamless round-trip interoperability with industry-standard software like Adobe Lightroom, Bridge, Zoner Photo Studio, and Capture One.
+    *   **Native Lossless Video Metadata (MP4 & MOV):** Write titles, descriptions, copyright, and keywords directly into video containers without re-encoding or quality loss.
     *   **Keyword Order Restoration:** Easily revert to your original keyword sequencing with a single click. This safety net guarantees that your manually sorted priority tags (crucial for Adobe Stock's Top 10 algorithm) are instantly restored if you need to roll back changes after an AI pass or batch edit.
 
 *   **Professional Metadata Management & Linguistics**
@@ -206,8 +73,9 @@ Want to see how ArtushVision AI performs in a real professional microstock workf
     *   **Auto-GPS Country Lookup (Reverse Geocoding):** Auto-translates GPS coordinates into readable city/country names via OpenStreetMap or ArcGIS to give the AI geographical context.
     *   **Dual-Language Spellcheck:** Real-time underlining and suggestions. Validate against two dictionaries simultaneously (e.g., English + your native language) without switching settings.
 
-*   **Powerful Batch Operations**
-    *   **Smarter Batch Rename:** Rename thousands of files using dynamic variables like `{TITLE}`, `{CC}`, `{DATE}`, or `{FOLDER_NAME}`.
+*   **Powerful Batch Operations & Web Export**
+    *   **[Export for Web & Format Conversion](/docs/web-export-format-conversion.html):** Batch convert photos (including RAW and 16-bit TIFF) to **WebP, AVIF, JPEG, or PNG** with web resizing, automatic sRGB conversion, selectable metadata profiles (including GPS stripping), SEO filenames, and reusable presets.
+    *   **SEO File Renaming & Save as Copy:** Rename single files or thousands of assets using dynamic variables (`{SEO_TITLE}`, `{TITLE}`, `{ORIG}`, `{N}`, `{C}`, `{YYYY}-{MM}-{DD}`), 1-click **`✨ SEO from Title`**, automatic duplicate numbering, and a **Save as copy** mode that keeps originals untouched.
     *   **Type-Ahead Autocomplete:** Predictive text powered by a pre-warmed database of 300,000+ highly commercial stock terms.
     *   **Bulk Metadata Editing:** Smart Add/Remove/Replace with `Old -> New` syntax and `Ctrl+H` support.
     *   **File Operations:** Integrated Copy, Move, and Delete with complete sidecar file synchronization.
@@ -217,6 +85,7 @@ Want to see how ArtushVision AI performs in a real professional microstock workf
     *   **Video Economy Mode:** Collage-based analysis to minimize API consumption and process video files efficiently.
     *   **Integrated Metadata Translator:** Easily translate existing tags between languages.
     *   **Field Constraints:** Customizable safety guardrails and visual per-session caps.
+    *   **Automatic Pre-Update Backup & Safe Prompt Updates:** Installer-level pre-update backup protects your configuration before upgrades, while application updates preserve your custom AI prompt profiles and selected models.
 
 ---
 
@@ -241,40 +110,3 @@ Want to see how ArtushVision AI performs in a real professional microstock workf
 ---
 
 *ArtushVision AI - Stability and precision for professional photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

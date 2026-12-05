@@ -1,147 +1,7 @@
 ---
 title: "Batch Metadata Operations & Bulk Editing"
-description: "Efficiently manage thousands of photos with ArtushVision AI batch processing tools. Bulk edit metadata, batch rename files, and use global search & replace for professional photography workflows."
+description: "Manage thousands of photos with ArtushVision AI batch tools. Bulk edit metadata, SEO batch rename files, and run global search & replace effortlessly."
 ---
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-h1 { text-align: center; }
-
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  margin: 20px auto;
-  max-width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: opacity 0.2s;
-}
-.screenshot-img:hover {
-  opacity: 0.95;
-}
-
-/* GitHub Téma vyhledávacího komponentu (Světlý i Tmavý režim) */
-#flex-search-container {
-  max-width: 500px;
-  margin: 25px auto;
-  position: relative;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
-
-#flex-search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
-  border: 1px solid #d0d7de;
-  background-color: #f6f8fa;
-  color: #24292f;
-}
-
-#flex-search-input::placeholder {
-  color: #57606a;
-  opacity: 1;
-}
-
-#flex-search-input:focus {
-  outline: none;
-  background-color: #ffffff;
-  border-color: #0969da;
-  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
-}
-
-#flex-results-container {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  border-radius: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 8px 0 0 0;
-  z-index: 100;
-  max-height: 300px;
-  overflow-y: auto;
-  display: none;
-  background-color: #ffffff;
-  border: 1px solid #d0d7de;
-  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-}
-
-#flex-results-container li {
-  border-bottom: 1px solid #d0d7de;
-}
-
-#flex-results-container li:last-child {
-  border-bottom: none;
-}
-
-#flex-results-container li a {
-  display: block;
-  padding: 12px 16px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: #24292f;
-  transition: background-color 0.1s, color 0.1s;
-}
-
-#flex-results-container li a:hover {
-  background-color: #0969da;
-  color: #ffffff;
-}
-
-#flex-results-container .no-results-msg {
-  padding: 12px 16px;
-  color: #57606a;
-  font-style: italic;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  #flex-search-input {
-    border: 1px solid #30363d;
-    background-color: #0d1117;
-    color: #c9d1d9;
-  }
-  #flex-search-input::placeholder {
-    color: #8b949e;
-  }
-  #flex-search-input:focus {
-    border-color: #58a6ff;
-    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
-  }
-  #flex-results-container {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
-  }
-  #flex-results-container li {
-    border-bottom: 1px solid #21262d;
-  }
-  #flex-results-container li a {
-    color: #c9d1d9;
-  }
-  #flex-results-container li a:hover {
-    background-color: #1f6feb;
-    color: #ffffff;
-  }
-  #flex-results-container .no-results-msg {
-    color: #8b949e;
-  }
-}
-</style>
-</div>
 
 # Batch Operations & Bulk Metadata Editing in ArtushVision AI
 
@@ -153,7 +13,9 @@ Efficiency in professional photography workflows is built on the ability to appl
 
 The Batch Panel allows for lightning-fast modification of metadata across multiple selected photos at once. For any batch action to take place, the photos must be **selected** (e.g., using `Ctrl+A`, `Shift+Click`, or `Ctrl+Click`) and must be **visible** (i.e., not hidden by any currently active filter).
 
-[IMAGE: A screenshot of the [Batch Operations](batch-operations-metadata-library-management.md) metadata editor window showing bulk string manipulation and search and replace features.]
+<a href="images/batch-operations-panel.webp" target="_blank" class="screenshot-link" title="Enlarge ArtushVision AI Batch Operations Panel">
+  <img src="images/batch-operations-panel.webp" alt="ArtushVision AI - Batch Operations panel and bulk metadata editing dialog" width="100%" class="screenshot-img" loading="lazy">
+</a>
 
 ---
 
@@ -175,14 +37,20 @@ Beyond simple text replacement, ArtushVision AI offers dedicated batch actions f
 
 ---
 
-## Dynamic Batch File Rename
-Organization starts with consistent file naming. The Batch Rename tool uses a dynamic placeholder system to create meaningful filenames based on the asset's own metadata.
+## Dynamic Batch File Rename, SEO Naming & Save as Copy
+Organization—and web search visibility—starts with consistent file naming. The Batch Rename and Single Rename tools use a dynamic variable system to build clean filenames directly from your metadata.
 
-* **Placeholder Logic:** Build filenames using variables such as `{TITLE}` (derived from metadata), `{DATE}` (from EXIF), and `{CC}` (automatic counter).
-* **Sequential Numbering:** Ensure your files follow a perfect numerical sequence, regardless of their original filenames.
-* **Live Preview:** View exactly how your files will be renamed before committing the changes to your hard drive.
+* **Quick Variable Menu (`{ } ▾`):** Insert dynamic placeholders with one click—including `{TITLE}` (from metadata), `{SEO_TITLE}` (lowercase, hyphenated web format), `{ORIG}` (original filename), `{N}` (base name), `{C}` (counter), and EXIF date/time tokens (`{YYYY}-{MM}-{DD}`, `{YYYY}`, `{MM}`, `{DD}`, `{HH}`, `{mm}`, `{SS}`).
+* **Built-in `SEO Web (Title)` Preset & SEO Format:** Enable **SEO Web Format** (with an optional max character length) to automatically convert titles into clean, lowercase, ASCII, hyphen-separated filenames ideal for blogs and websites.
+* **1-Click `✨ SEO from Title` (Single Rename / `F2`):** When renaming an individual photo from the grid or Detail Window, click **`✨ SEO from Title`** to instantly generate a web-ready filename from its Title.
+* **Save as Copy (Keep Originals Untouched):** Enable **Save as copy** to create renamed copies in the **same folder**, a **subfolder**, or a **custom folder**, leaving your original files and sidecars completely unchanged.
+* **Automatic Duplicate Numbering & Live Preview:** Preview the exact resulting filenames before committing changes. If multiple photos share the same generated name, automatic numbering prevents overwrites.
 
-[IMAGE: A close-up of the dynamic Batch Rename dialog showing the pattern {DATE}_{TITLE}_{CC} and the resulting file preview for image organization.]
+<a href="images/web-export-dialog.webp" target="_blank" class="screenshot-link" title="Enlarge ArtushVision AI Advanced Batch Rename Dialog">
+  <img src="images/web-export-dialog.webp" alt="ArtushVision AI - Advanced Batch Rename dialog with SEO Web (Title) preset, dynamic variables menu, Save as copy option, and live preview" width="100%" class="screenshot-img" loading="lazy">
+</a>
+
+> **Need format conversion & resizing too?** For exporting photos directly to **WebP, AVIF, JPEG, or PNG** with web resizing, sRGB conversion, and privacy-safe metadata profiles, see **[Export for Web & Format Conversion](/docs/web-export-format-conversion.html)**.
 
 ---
 
@@ -323,40 +191,3 @@ Search the documentation pages directly or jump back to the main [Complete Docum
 
 ---
 *ArtushVision AI - High-performance library management and precision for professional photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

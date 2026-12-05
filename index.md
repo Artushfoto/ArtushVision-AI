@@ -3,36 +3,6 @@ title: "Professional Microstock Metadata Workstation"
 description: "The ultimate AI-powered workstation for microstock metadata, SEO optimization, and batch FTP distribution with built-in Market Intelligence"
 ---
 
-<!-- Cookie Consent Styly a Skript -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" />
-<script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js"></script>
-<script>
-window.addEventListener("load", function() {
-  window.cookieconsent.initialise({
-    "palette": {
-      "popup": { "background": "#24292f", "text": "#ffffff" },
-      "button": { "background": "#2ea44f", "text": "#ffffff" }
-    },
-    "theme": "classic",
-    "position": "bottom",
-    "type": "opt-in",
-    "content": {
-      "message": "This website uses cookies to ensure you get the best experience and to measure traffic.",
-      "dismiss": "Decline",
-      "allow": "Allow cookies",
-      "link": "Learn more"
-    },
-    onStatusChange: function(status) {
-      if (this.hasConsented()) {
-        if (typeof window.loadAnalyticsAfterConsent === 'function') {
-          window.loadAnalyticsAfterConsent();
-        }
-      }
-    }
-  });
-});
-</script>
-
 <style>
   /* Vypne tmavou kartu pouze pro tuto hlavní stránku */
   .markdown-body h1 {
@@ -42,258 +12,79 @@ window.addEventListener("load", function() {
       padding: 10px 0 !important;
       color: #24292f !important;
   }
-  
-  /* Vypne i vznášecí animaci */
   .markdown-body h1:hover {
       transform: none !important;
       box-shadow: none !important;
   }
-</style>
-
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-
-/* Flexbox kontejner pro rozdělení vršku (Hero sekce) na poloviny */
-.hero-split {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 30px;
-  margin: 10px 0 40px 0;
-}
-.hero-text {
-  flex: 1.1;
-}
-.hero-image {
-  flex: 0.9;
-}
-@media (max-width: 900px) {
   .hero-split {
-    flex-direction: column;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    margin: 10px 0 40px 0;
   }
-}
-
-/* Zelený Privacy Callout Box s plnou podporou pro Světlý i Tmavý režim - CELÁ ŠÍŘKA */
-.privacy-callout {
-  background-color: rgba(46, 164, 78, 0.08);
-  border: 1px solid rgba(26, 127, 55, 0.3);
-  border-radius: 6px;
-  padding: 18px;
-  margin: 25px 0;
-  width: 100%;
-  box-sizing: border-box;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
-.privacy-callout h2 {
-  color: #1a7f37;
-  margin-top: 0;
-  margin-bottom: 8px;
-  font-size: 15px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-.privacy-callout p {
-  margin: 0;
-  font-size: 13.5px;
-  color: #24292f;
-  line-height: 1.5;
-}
-
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: opacity 0.2s;
-}
-.screenshot-img:hover {
-  opacity: 0.95;
-}
-
-/* Tlačítka (Call to Action) - UŽŠÍ PRO LEPŠÍ ZOBRAZENÍ VEDLE SEBE */
-.btn {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  width: 230px;
-  max-width: 100%;
-  padding: 10px 15px;
-  font-size: 15px;
-  font-weight: 600;
-  text-align: center;
-  text-decoration: none;
-  border-radius: 6px;
-  transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
-  cursor: pointer;
-  box-sizing: border-box;
-}
-.btn-primary {
-  background-color: #0969da;
-  color: #ffffff !important;
-  border: 1px solid #0969da;
-}
-.btn-primary:hover {
-  background-color: #0550ae;
-  box-shadow: 0 3px 8px rgba(9, 105, 218, 0.2);
-}
-.btn-success {
-  background-color: #2da44e;
-  color: #ffffff !important;
-  border: 1px solid #2da44e;
-}
-.btn-success:hover {
-  background-color: #2c974b;
-  box-shadow: 0 3px 8px rgba(45, 164, 78, 0.2);
-}
-
-/* GitHub Téma vyhledávacího komponentu - ZAROVNÁNO DOLEVA */
-#flex-search-container {
-  max-width: 500px;
-  margin: 15px 0 25px 0;
-  position: relative;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
-
-#flex-search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
-  border: 1px solid #d0d7de;
-  background-color: #f6f8fa;
-  color: #24292f;
-}
-
-#flex-search-input::placeholder {
-  color: #57606a;
-  opacity: 1;
-}
-
-#flex-search-input:focus {
-  outline: none;
-  background-color: #ffffff;
-  border-color: #0969da;
-  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
-}
-
-#flex-results-container {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  border-radius: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 8px 0 0 0;
-  z-index: 100;
-  max-height: 300px;
-  overflow-y: auto;
-  display: none;
-  background-color: #ffffff;
-  border: 1px solid #d0d7de;
-  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-}
-
-#flex-results-container li {
-  border-bottom: 1px solid #d0d7de;
-}
-
-#flex-results-container li:last-child {
-  border-bottom: none;
-}
-
-#flex-results-container li a {
-  display: block;
-  padding: 12px 16px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: #24292f;
-  transition: background-color 0.1s, color 0.1s;
-}
-
-#flex-results-container li a:hover {
-  background-color: #0969da;
-  color: #ffffff;
-}
-
-#flex-results-container .no-results-msg {
-  padding: 12px 16px;
-  color: #57606a;
-  font-style: italic;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
+  .hero-text { flex: 1.1; }
+  .hero-image { flex: 0.9; }
+  @media (max-width: 900px) {
+    .hero-split { flex-direction: column; }
+  }
   .privacy-callout {
-    background-color: rgba(35, 134, 54, 0.15);
-    border: 1px solid rgba(46, 164, 78, 0.4);
+    background-color: rgba(46, 164, 78, 0.08);
+    border: 1px solid rgba(26, 127, 55, 0.3);
+    border-radius: 6px;
+    padding: 18px;
+    margin: 25px 0;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
   }
   .privacy-callout h2 {
-    color: #2ea44e;
+    color: #1a7f37;
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
   }
   .privacy-callout p {
-    color: #c9d1d9;
+    margin: 0;
+    font-size: 13.5px;
+    color: #24292f;
+    line-height: 1.5;
   }
-  #flex-search-input {
-    border: 1px solid #30363d;
-    background-color: #0d1117;
-    color: #c9d1d9;
+  .btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 230px;
+    max-width: 100%;
   }
-  #flex-search-input::placeholder {
-    color: #8b949e;
+  #flex-search-container {
+    margin: 15px 0 25px 0;
   }
-  #flex-search-input:focus {
-    border-color: #58a6ff;
-    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
+  @media (prefers-color-scheme: dark) {
+    .markdown-body h1 { color: #f0f6fc !important; }
+    .privacy-callout {
+      background-color: rgba(35, 134, 54, 0.15);
+      border: 1px solid rgba(46, 164, 78, 0.4);
+    }
+    .privacy-callout h2 { color: #2ea44e; }
+    .privacy-callout p { color: #c9d1d9; }
   }
-  #flex-results-container {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
-  }
-  #flex-results-container li {
-    border-bottom: 1px solid #21262d;
-  }
-  #flex-results-container li a {
-    color: #c9d1d9;
-  }
-  #flex-results-container li a:hover {
-    background-color: #1f6feb;
-    color: #ffffff;
-  }
-  #flex-results-container .no-results-msg {
-    color: #8b949e;
-  }
-}
 </style>
-
-</div>
 
 <h1 style="text-align: left; margin-top: 0; padding-top: 0; font-size: 2.2em;">ArtushVision AI | Professional Microstock Metadata Workstation</h1>
 
 <div style="width: 100%; max-width: 1200px; margin: 0 auto 20px auto; border: 1px solid #333; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); overflow: hidden; background-color: #253544; line-height: 0;">
   <object type="image/svg+xml" data="artushvision.svg" title="ArtushVision AI Software Features - Smart Microstock Tagging" aria-label="ArtushVision AI Software Features - Smart Microstock Tagging" style="width: 100%; height: auto; aspect-ratio: 841.89 / 210.47; display: block; pointer-events: auto !important; outline: none; border: none; margin: 0; padding: 0;">
-    <img src="artushvision.svg" alt="ArtushVision AI Software Features - Smart Microstock Tagging" />
+    <img src="artushvision.svg" alt="ArtushVision AI Software Features - Smart Microstock Tagging" loading="lazy" />
   </object>
 </div>
 
 ---
 
-## [Quick link: What's New in ArtushVision AI v1.22](https://vision.artushfoto.eu/docs/whats-new.html)
+## [Quick link: What's New in ArtushVision AI v2026.1.30](https://vision.artushfoto.eu/docs/whats-new.html)
 
 <div class="hero-split">
   <div class="hero-text">
@@ -401,6 +192,7 @@ ArtushVision AI eliminates the friction between editing software, AI tagging, an
     * **1-Click Automated CSV Upload:** Generates a temporary, agency-specific CSV with matching category IDs, uploads it alongside your media, and automatically purges it.
     * **Universal Category Mapping:** Pre-configured mapping for Adobe Stock, Shutterstock, and other major agencies.
     * **FTP Status Badges:** Successful uploads write micro-badges directly into XMP metadata for persistent tracking.
+    * **Alamy Supertagger Chrome Extension:** Pair your Alamy CSV exports with our [Alamy Supertagger & CSV Autofill](/docs/alamy-supertagger.html) browser extension to autofill titles, descriptions, keywords, categories, and top 10 Supertags directly inside Alamy Image Manager.
 
 * ### <a href="/docs/smart-grid-filters-search-metadata-management.html">Advanced Interface & Portfolio Organization</a>
     * **Blazing-Fast Image Grid:** Displays Titles, Descriptions, and Keywords directly below every card. Includes comprehensive Thumbnail Badges.
@@ -416,7 +208,8 @@ ArtushVision AI eliminates the friction between editing software, AI tagging, an
     * **Dual-Language Spellcheck:** Validate against two dictionaries simultaneously without switching settings.
 
 * ### <a href="/docs/batch-operations-metadata-library-management.html">Powerful Batch Operations & Configuration</a>
-    * **Smarter Batch Rename:** Rename thousands of files using dynamic variables like `{TITLE}`, `{CC}`, `{DATE}`, or `{FOLDER_NAME}`.
+    * **SEO File Renaming & Save as Copy:** Rename single files or large batches using dynamic variables like `{SEO_TITLE}`, `{TITLE}`, `{ORIG}`, `{N}`, and `{YYYY}-{MM}-{DD}` — with 1-click SEO formatting and an option to save renamed copies into a subfolder while keeping originals intact.
+    * **[Export for Web & Format Conversion](/docs/web-export-format-conversion.html):** Convert photos (including RAW and 16-bit TIFF) to **WebP, AVIF, JPEG, or PNG** with web resizing, automatic sRGB conversion, selectable metadata profiles (including GPS stripping), SEO filenames, and reusable presets.
     * **Bulk Metadata Editing:** Smart Add/Remove/Replace with `Old -> New` syntax and `Ctrl+H` support.
     * **Ollama VRAM Context Tuning:** Optimize memory allocation based on your GPU hardware.
     * **Video Economy Mode:** Collage-based analysis to minimize API consumption and process video files efficiently.
@@ -473,7 +266,7 @@ ArtushVision AI eliminates the friction between editing software, AI tagging, an
     <tr>
       <td style="border: 1px solid #d0d7de; padding: 8px;"><b>Format Support</b></td>
       <td style="border: 1px solid #d0d7de; padding: 8px;">JPG Only</td>
-      <td style="border: 1px solid #d0d7de; padding: 8px;"><b>JPG, RAW, Video, TIFF, webp, HEIC, Lossless MP4 & MOV Direct Injection (Native metadata management to stock videographers) </b></td>
+      <td style="border: 1px solid #d0d7de; padding: 8px;"><b>JPG, RAW, Video, TIFF, WebP, AVIF, HEIC, Lossless MP4 &amp; MOV Direct Injection (Native metadata management for stock videographers)</b></td>
     </tr>
     <tr>
       <td style="border: 1px solid #d0d7de; padding: 8px;"><b>Pricing Model</b></td>
@@ -505,11 +298,14 @@ ArtushVision AI eliminates the friction between editing software, AI tagging, an
 </div>
 
 ### 1. Getting Started
+* [Key Features Overview](/key-features.html)
 * [System Requirements & Installation](/docs/installation.html)
-* [First Launch & Activation](/docs/download-purchase.html)
+* [First Launch, Download & Activation](/docs/download-purchase.html)
+* [Free Trial (Lite Edition) Limits & Testing](/docs/free-trial-limits-and-testing.html)
 * [Interface Overview](/docs/interface-overview.html)
 * [Detail Window Overview](/docs/detail-window-interface-overview.html)
 * [Cloud AI & OpenRouter API Setup](/docs/cloud-ai-openrouter-api-setup.html)
+* [Ollama Installation Guide](/docs/ollama-installation-guide.html)
 * [Local AI Setup & Integrated Model Manager](/docs/local-ai-model-manager-ollama.html)
 
 ### 2. Core Workflows
@@ -520,6 +316,7 @@ ArtushVision AI eliminates the friction between editing software, AI tagging, an
 * [Create and Optimize Custom AI Prompts](/docs/create-and-optimize-custom-ai-prompts.html)
 * [Manual Editing, Multi-language Spellcheck & Interactive Map](/docs/smart-manual-keywording-batch-editing.html)
 * [Batch Metadata Actions, Search & Replace](/docs/batch-operations-metadata-library-management.html)
+* [Export for Web & Format Conversion (WebP, AVIF, JPEG, PNG)](/docs/web-export-format-conversion.html)
 * [Metadata Compatibility and File Handling in ArtushVision AI](https://vision.artushfoto.eu/docs/metadata-compatibility-and-file-handling.html)
 * [Simple Geotagging Photos: Manual Coordinates and GPX Track Import  ](https://vision.artushfoto.eu/docs/geotagging-photos.html)
 * [Microstock Category Mapping Matrix](/docs/category-matrix.html)
@@ -529,6 +326,7 @@ ArtushVision AI eliminates the friction between editing software, AI tagging, an
 ### 3. Professional Asset Distribution
 * [Getty Images ESP Metadata Optimizer & Resolver](/docs/getty-images-esp-metadata-optimizer.html)
 * [Global Stock Distribution & Multi-threaded FTP Suite](/docs/global-stock-distribution-ftp.html)
+* [Alamy Supertagger & CSV Autofill (Chrome Extension)](/docs/alamy-supertagger.html)
 * [Dynamic CSV Template Mapping](/docs/settings-configuration-customization.html#advanced-csv-template-editor)
 
 ### 4. Advanced Management
@@ -554,6 +352,8 @@ Search the documentation pages directly or jump back to the main [Complete Docum
 [❓ Frequently Asked Questions (FAQ)](/docs/faq.html)
 
 [💬 Support, Bugs & Community Forum](https://github.com/Artushfoto/ArtushVision-AI/discussions)
+
+[📄 Legal Terms, EULA & Privacy Policy](/docs/legal-terms.html)
 
 [📷 Developer's Photography Portfolio: artushfoto.eu](https://artushfoto.eu)
 
@@ -634,47 +434,4 @@ document.addEventListener("DOMContentLoaded", function() {
     }
   });
 });
-</script>
-
-<!-- Odložené a podmíněné načtení Google Analytics s ohledem na Cookie Consent -->
-<script>
-  window.loadAnalyticsAfterConsent = function() {
-    if (window.analyticsLoaded) return;
-    window.analyticsLoaded = true;
-
-    var gtagScript = document.createElement('script');
-    gtagScript.async = true;
-    gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-    document.head.appendChild(gtagScript);
-
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function(){ dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-KCZWMGZFJ5');
-  };
-
-  document.addEventListener("DOMContentLoaded", function() {
-    function checkConsentAndLoad() {
-      const cookieConstData = document.cookie;
-      if (cookieConstData.indexOf('cookieconsent_status=allow') !== -1) {
-        window.loadAnalyticsAfterConsent();
-        return;
-      }
-      
-      let analyticsLoaded = false;
-      function triggerOnInteraction() {
-        if (analyticsLoaded) return;
-        if (document.cookie.indexOf('cookieconsent_status=allow') !== -1) {
-          analyticsLoaded = true;
-          window.loadAnalyticsAfterConsent();
-          document.removeEventListener('scroll', triggerOnInteraction);
-          document.removeEventListener('mousemove', triggerOnInteraction);
-        }
-      }
-      document.addEventListener('scroll', triggerOnInteraction, { passive: true });
-      document.addEventListener('mousemove', triggerOnInteraction, { passive: true });
-    }
-
-    setTimeout(checkConsentAndLoad, 1000);
-  });
 </script>

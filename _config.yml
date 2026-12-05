@@ -28,10 +28,15 @@ exclude:
 # Nastavení Google Analytics
 google_analytics: "G-KCZWMGZFJ5"
 
-# Automatické přiřazení šablony default.html pro všechny stránky
+# Výchozí sdílený obrázek a Twitter karta pro jekyll-seo-tag (og:image)
+twitter:
+  card: summary_large_image
+
+# Automatické přiřazení šablony default.html a výchozího og:image pro všechny stránky
 defaults:
   - scope:
       path: ""
     values:
       layout: "default"
+      image: "/artushvision.webp"
 # --- _config.yml ---

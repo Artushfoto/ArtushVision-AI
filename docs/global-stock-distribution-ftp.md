@@ -2,146 +2,6 @@
 title: "Microstock Distribution and Smart FTP Uploader"
 description: "Streamline your microstock workflow with the Smart FTP Uploader. Features per-server multi-threading, automated CSV generation, and visual status tracking."
 ---
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-h1 { text-align: center; }
-
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  margin: 20px auto;
-  max-width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: opacity 0.2s;
-}
-.screenshot-img:hover {
-  opacity: 0.95;
-}
-
-/* GitHub Téma vyhledávacího komponentu (Světlý i Tmavý režim) */
-#flex-search-container {
-  max-width: 500px;
-  margin: 25px auto;
-  position: relative;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
-
-#flex-search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
-  border: 1px solid #d0d7de;
-  background-color: #f6f8fa;
-  color: #24292f;
-}
-
-#flex-search-input::placeholder {
-  color: #57606a;
-  opacity: 1;
-}
-
-#flex-search-input:focus {
-  outline: none;
-  background-color: #ffffff;
-  border-color: #0969da;
-  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
-}
-
-#flex-results-container {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  border-radius: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 8px 0 0 0;
-  z-index: 100;
-  max-height: 300px;
-  overflow-y: auto;
-  display: none;
-  background-color: #ffffff;
-  border: 1px solid #d0d7de;
-  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-}
-
-#flex-results-container li {
-  border-bottom: 1px solid #d0d7de;
-}
-
-#flex-results-container li:last-child {
-  border-bottom: none;
-}
-
-#flex-results-container li a {
-  display: block;
-  padding: 12px 16px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: #24292f;
-  transition: background-color 0.1s, color 0.1s;
-}
-
-#flex-results-container li a:hover {
-  background-color: #0969da;
-  color: #ffffff;
-}
-
-#flex-results-container .no-results-msg {
-  padding: 12px 16px;
-  color: #57606a;
-  font-style: italic;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  #flex-search-input {
-    border: 1px solid #30363d;
-    background-color: #0d1117;
-    color: #c9d1d9;
-  }
-  #flex-search-input::placeholder {
-    color: #8b949e;
-  }
-  #flex-search-input:focus {
-    border-color: #58a6ff;
-    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
-  }
-  #flex-results-container {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
-  }
-  #flex-results-container li {
-    border-bottom: 1px solid #21262d;
-  }
-  #flex-results-container li a {
-    color: #c9d1d9;
-  }
-  #flex-results-container li a:hover {
-    background-color: #1f6feb;
-    color: #ffffff;
-  }
-  #flex-results-container .no-results-msg {
-    color: #8b949e;
-  }
-}
-</style>
-</div>
 
 # Global Microstock Distribution and Smart FTP Uploader
 
@@ -162,8 +22,8 @@ Not all stock agencies are built the same. While some servers can handle aggress
 
 **Global Distribution & Smart FTP Suite**
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-multiple-upload.webp" target="_blank" class="screenshot-link">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-multiple-upload.webp" alt="ArtushVision AI - Multi-threaded FTP Uploader for Microstock Distribution" width="100%" class="screenshot-img">
+<a href="/docs/images/ftp-multiple-upload.webp" target="_blank" class="screenshot-link">
+  <img src="/docs/images/ftp-multiple-upload.webp" alt="ArtushVision AI - Multi-threaded FTP Uploader for Microstock Distribution" width="100%" class="screenshot-img" loading="lazy">
 </a>   
 <div style="height: 15px;"></div>
 
@@ -183,6 +43,9 @@ Skip the manual spreadsheet work. The FTP module is deeply integrated with a pow
 * **Automated CSV Upload:** Assign a specific CSV template to an FTP server. When you start an upload, the application automatically generates the required CSV file with correct agency category IDs and uploads it alongside your media.
 * **Temporary File Cleanup:** Generated CSV files are automatically removed from your local drive once the upload is complete to maintain a clean workspace. (You can edit these templates in the [CSV Editor](/docs/settings-configuration-customization.html#advanced-csv-template-editor)).
 * **Agency Profiles:** Group your servers into Profiles (e.g., Exclusive Video Agencies or Main Stock Photo) to select multiple targets with a single click.
+* **Built-in Agency Presets & Templates:** Includes ready-to-use FTP presets and CSV templates for major stock agencies—including **Adobe Stock, Shutterstock, Alamy, Canva, 123RF, Magnific/Freepik, Motion Elements, Pond5, Depositphotos, Dreamstime, and Envato**.
+* **Save Assignments Without Uploading:** Use the **Save** button directly inside the FTP dialog to persist your CSV template assignments and server settings without starting an immediate upload.
+* **Alamy Browser Automation:** Pair your Alamy CSV exports with our **[Alamy Supertagger & CSV Autofill](/docs/alamy-supertagger.html)** Chrome extension to autofill titles, descriptions, keywords, categories, and Top 10 Supertags directly inside Alamy Image Manager.
 
 ---
 
@@ -192,15 +55,15 @@ Speed up your distribution workflow by grouping multiple stock agencies together
 Click to `File` → `Settings` → `Manage FTP Servers` or Select files and Click On Bottom Bar → `Upload via FTP` → `Manage FTP Servers`
 
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-server-index.webp" target="_blank" class="screenshot-link" style="max-width: 800px; margin: 20px 0;">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-server-index.webp" alt="ArtushVision AI - Manage Microstock FTP Agencies and Servers" style="width: 800px;" class="screenshot-img">
+<a href="/docs/images/ftp-server-index.webp" target="_blank" class="screenshot-link" style="max-width: 800px; margin: 20px 0;">
+  <img src="/docs/images/ftp-server-index.webp" alt="ArtushVision AI - Manage Microstock FTP Agencies and Servers" style="width: 800px;" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
 Click to `Add FTP` or `Double click` to FTP Agency → `Add or Update FTP Settings`
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-editor.webp" target="_blank" class="screenshot-link" style="max-width: 600px; margin: 20px 0;">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-editor.webp" alt="ArtushVision AI - FTP Upload Settings and Server Editor" style="width: 400px;" class="screenshot-img">
+<a href="/docs/images/ftp-editor.webp" target="_blank" class="screenshot-link" style="max-width: 600px; margin: 20px 0;">
+  <img src="/docs/images/ftp-editor.webp" alt="ArtushVision AI - FTP Upload Settings and Server Editor" style="width: 400px;" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -210,8 +73,8 @@ Click to `Add FTP` or `Double click` to FTP Agency → `Add or Update FTP Settin
 
 Select `FTP Agencies` and `Save Profile Group`
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-group-profiles.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 800px; flex: 1 1 auto;">
-    <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-group-profiles.webp" alt="ArtushVision AI - Microstock FTP Custom Server Groups Configuration" style="width: 100%; max-width: 800px;" class="screenshot-img">
+<a href="/docs/images/ftp-group-profiles.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 800px; flex: 1 1 auto;">
+    <img src="/docs/images/ftp-group-profiles.webp" alt="ArtushVision AI - Microstock FTP Custom Server Groups Configuration" style="width: 100%; max-width: 800px;" class="screenshot-img" loading="lazy">
   </a>
 <div style="height: 15px;"></div>
 
@@ -229,8 +92,8 @@ Never upload the same file twice by accident. ArtushVision AI remembers the comp
 
 **FTP history badge in Main Grid**
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-badge.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 400px; flex: 1 1 auto;">
-    <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-badge.webp" alt="ArtushVision AI - FTP Upload History Badges in Photo Grid" style="width: 100%; max-width: 400px;" class="screenshot-img">
+<a href="/docs/images/ftp-badge.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 400px; flex: 1 1 auto;">
+    <img src="/docs/images/ftp-badge.webp" alt="ArtushVision AI - FTP Upload History Badges in Photo Grid" style="width: 100%; max-width: 400px;" class="screenshot-img" loading="lazy">
   </a>
 <div style="height: 15px;"></div>
 
@@ -238,8 +101,8 @@ Never upload the same file twice by accident. ArtushVision AI remembers the comp
 
 Right-Mouse-click to any image in main grid → `Edit FTP History (Selection)`
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-badge-editor.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 100%; flex: 1 1 auto;">
-    <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-badge-editor.webp" alt="ArtushVision AI - Edit Microstock FTP Upload History" style="width: 100%; max-width: 100%;" class="screenshot-img">
+<a href="/docs/images/ftp-badge-editor.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 100%; flex: 1 1 auto;">
+    <img src="/docs/images/ftp-badge-editor.webp" alt="ArtushVision AI - Edit Microstock FTP Upload History" style="width: 100%; max-width: 100%;" class="screenshot-img" loading="lazy">
   </a>
 <div style="height: 15px;"></div>
 
@@ -247,8 +110,8 @@ Right-Mouse-click to any image in main grid → `Edit FTP History (Selection)`
 
 Setup upload history → `Select or add servers, where is file already uploaded`
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-add-badge.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 400px; flex: 1 1 auto;">
-    <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-add-badge.webp" alt="ArtushVision AI - Manually Add FTP Status Badge to File Metadata" style="width: 100%; max-width: 400px;" class="screenshot-img">
+<a href="/docs/images/ftp-add-badge.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 400px; flex: 1 1 auto;">
+    <img src="/docs/images/ftp-add-badge.webp" alt="ArtushVision AI - Manually Add FTP Status Badge to File Metadata" style="width: 100%; max-width: 400px;" class="screenshot-img" loading="lazy">
   </a>
 <div style="height: 15px;"></div>
 
@@ -266,8 +129,8 @@ Manage thousands of assets with surgical precision using the dedicated FTP filte
 
 Go to `Filter Toolbar` → `Advanced FTP Filter`
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-filter.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 500px; flex: 1 1 auto;">
-    <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/ftp-filter.webp" alt="ArtushVision AI - Advanced FTP Upload Filter for Microstock Assets" style="width: 100%; max-width: 500px;" class="screenshot-img">
+<a href="/docs/images/ftp-filter.webp" target="_blank" class="screenshot-link" style="margin: 0; max-width: 500px; flex: 1 1 auto;">
+    <img src="/docs/images/ftp-filter.webp" alt="ArtushVision AI - Advanced FTP Upload Filter for Microstock Assets" style="width: 100%; max-width: 500px;" class="screenshot-img" loading="lazy">
   </a>
 <div style="height: 15px;"></div>
 
@@ -282,7 +145,7 @@ To protect contributors from costly metadata rejections and search ranking penal
 * **Non-Destructive & Safe:** The pre-check never modifies your files automatically. It presents an actionable summary list of flagged files, allowing you to cancel and fix issues with one click or proceed intentionally.
 
   <a href="images/ftp-guard.webp" target="_blank" class="screenshot-link">
-  <img src="images/ftp-guard.webp" alt="ArtushVision AI Smart FTP Pre-Check & Alphabetical Sorting Guard" width="100%" class="screenshot-img">
+  <img src="images/ftp-guard.webp" alt="ArtushVision AI Smart FTP Pre-Check & Alphabetical Sorting Guard" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -290,7 +153,7 @@ To protect contributors from costly metadata rejections and search ranking penal
 
 ## Smart FTP Upload Tracking & Distribution Manager
 
-Go to Upload via FTP - ´Upload status´
+Go to `Upload via FTP` → `Upload Status`
 
 Managing submissions across multiple stock agencies often leads to confusion about which file has already been sent where. The new **FTP Upload Tracking** provides complete visibility and full control over your entire distribution workflow:
 
@@ -301,7 +164,7 @@ Managing submissions across multiple stock agencies often leads to confusion abo
 * **Streamlined Batch Queueing:** Send remaining files to multiple unsubmitted agencies in one smooth, automated run.
 
   <a href="images/ftp-tracking-manager.webp" target="_blank" class="screenshot-link">
-  <img src="images/ftp-tracking-manager.webp" alt="ArtushVision AI Smart FTP Pre-Check & Alphabetical Sorting Guard" width="100%" class="screenshot-img">
+  <img src="images/ftp-tracking-manager.webp" alt="ArtushVision AI Smart FTP Upload Tracking & Distribution Manager" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -338,40 +201,3 @@ Search the documentation pages directly or jump back to the main [Complete Docum
 ---
 
 *ArtushVision AI - Stability and precision for professional photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

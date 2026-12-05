@@ -1,182 +1,7 @@
 ---
 title: "Download & purchase License for Stock Photography Workflow"
-description: "Download the free version or buy a lifetime commercial license of ArtushVision AI. Automate your stock photography keywording, offline AI batch processing, and FTP distribution with a one-time payment."
+description: "Download the free Lite version or buy a lifetime commercial license for ArtushVision AI. Automate offline AI keywording and FTP uploads with one payment."
 ---
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-h1 { text-align: center; }
-
-/* Tlačítka (Call to Action) */
-.btn {
-  display: inline-block;
-  width: 280px;
-  max-width: 100%;
-  padding: 12px 20px;
-  margin: 8px 0;
-  font-size: 15px;
-  font-weight: 600;
-  text-align: center;
-  text-decoration: none;
-  border-radius: 6px;
-  transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
-  cursor: pointer;
-  box-sizing: border-box;
-}
-.btn-primary {
-  background-color: #0969da;
-  color: #ffffff !important;
-  border: 1px solid #0969da;
-}
-.btn-primary:hover {
-  background-color: #0550ae;
-  box-shadow: 0 3px 8px rgba(9, 105, 218, 0.2);
-}
-.btn-success {
-  background-color: #2da44e;
-  color: #ffffff !important;
-  border: 1px solid #2da44e;
-}
-.btn-success:hover {
-  background-color: #2c974b;
-  box-shadow: 0 3px 8px rgba(45, 164, 78, 0.2);
-}
-
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  margin: 20px auto;
-  max-width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: opacity 0.2s;
-}
-.screenshot-img:hover {
-  opacity: 0.95;
-}
-
-/* GitHub Téma vyhledávacího komponentu (Světlý i Tmavý režim) */
-#flex-search-container {
-  max-width: 500px;
-  margin: 25px auto;
-  position: relative;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
-
-#flex-search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
-  border: 1px solid #d0d7de;
-  background-color: #f6f8fa;
-  color: #24292f;
-}
-
-#flex-search-input::placeholder {
-  color: #57606a;
-  opacity: 1;
-}
-
-#flex-search-input:focus {
-  outline: none;
-  background-color: #ffffff;
-  border-color: #0969da;
-  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
-}
-
-#flex-results-container {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  border-radius: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 8px 0 0 0;
-  z-index: 100;
-  max-height: 300px;
-  overflow-y: auto;
-  display: none;
-  background-color: #ffffff;
-  border: 1px solid #d0d7de;
-  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-}
-
-#flex-results-container li {
-  border-bottom: 1px solid #d0d7de;
-}
-
-#flex-results-container li:last-child {
-  border-bottom: none;
-}
-
-#flex-results-container li a {
-  display: block;
-  padding: 12px 16px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: #24292f;
-  transition: background-color 0.1s, color 0.1s;
-}
-
-#flex-results-container li a:hover {
-  background-color: #0969da;
-  color: #ffffff;
-}
-
-#flex-results-container .no-results-msg {
-  padding: 12px 16px;
-  color: #57606a;
-  font-style: italic;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  #flex-search-input {
-    border: 1px solid #30363d;
-    background-color: #0d1117;
-    color: #c9d1d9;
-  }
-  #flex-search-input::placeholder {
-    color: #8b949e;
-  }
-  #flex-search-input:focus {
-    border-color: #58a6ff;
-    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
-  }
-  #flex-results-container {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
-  }
-  #flex-results-container li {
-    border-bottom: 1px solid #21262d;
-  }
-  #flex-results-container li a {
-    color: #c9d1d9;
-  }
-  #flex-results-container li a:hover {
-    background-color: #1f6feb;
-    color: #ffffff;
-  }
-  #flex-results-container .no-results-msg {
-    color: #8b949e;
-  }
-}
-</style>
-</div>
 
 # Download & Purchase ArtushVision AI - Offline Keywording Software
 
@@ -196,8 +21,8 @@ h1 { text-align: center; }
 
 ArtushVision AI uses a single, unified software build. The application operates in the Limited Free Version mode by default. Entering a valid commercial license key inside the application settings instantly unlocks the full Pro Edition.
 
-* <a href="https://github.com/Artushfoto/ArtushVision-AI/releases/download/v2026.1.22/ArtushVisionAI_Setup_v2026.1.22.exe" title="Download ArtushVision AI Windows Installer" class="btn btn-primary">⬇️ Download Standard Installer (.exe)</a><br>Recommended for Windows 10/11 64-bit. Guides you through the setup process.
-* <a href="https://github.com/Artushfoto/ArtushVision-AI/releases/download/v2026.1.22/ArtushVision.AI_v2026.1.22.zip" title="Download ArtushVision AI Portable Version" class="btn btn-primary" style="margin-top: 15px;">⬇️ Download Portable Version (.zip)</a><br>Run without installation. Simply extract the archive and launch the application.
+* <a href="https://github.com/Artushfoto/ArtushVision-AI/releases/download/v2026.1.30/ArtushVisionAI_Setup_v2026.1.30.exe" title="Download ArtushVision AI Windows Installer" class="btn btn-primary">⬇️ Download Standard Installer (.exe)</a><br>Recommended for Windows 10/11 64-bit. Guides you through the setup process.
+* <a href="https://github.com/Artushfoto/ArtushVision-AI/releases/download/v2026.1.30/ArtushVision.AI_v2026.1.30.zip" title="Download ArtushVision AI Portable Version" class="btn btn-primary" style="margin-top: 15px;">⬇️ Download Portable Version (.zip)</a><br>Run without installation. Simply extract the archive and launch the application.
 
 **Version Archive & Software Rollback**
 
@@ -221,7 +46,7 @@ If the latest AI release introduces unexpected behavior in your workflow, you ca
 | :--- | :--- | :--- |
 | **Pricing** | **Free to use** | **$39.99** *(One-time payment)* |
 | **Commercial Usage** | Limited by operational constraints | Yes, fully optimized for high-volume microstock business |
-| **Market Inteligence** | **1 analyse** per app run | **Unlimited** image & video batching |
+| **Market Intelligence** | **1 analysis** per app run | **Unlimited** image & video batching |
 | **Offline AI Batch Processing** | **3 AI analyses** per app run | **Unlimited** image & video batching |
 | **Metadata File Saving** | **10 file saves** per app run | **Unlimited** local XMP/IPTC updates |
 | **Getty Images AI Resolver** | **3 Getty optimizations** per app run | **Unlimited** editing & mapping |
@@ -316,40 +141,3 @@ Search the documentation pages directly or jump back to the main [Complete Docum
 ---
 
 *ArtushVision AI - Stability, offline AI keywording, and precision for professional microstock photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

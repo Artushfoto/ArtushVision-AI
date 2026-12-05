@@ -3,32 +3,6 @@ layout: default
 title: "Advanced AI Prompting and Profile Editor"
 description: "Complete technical reference for AI variables and professional prompting in ArtushVision AI. Master dynamic EXIF, GPS, and metadata injection."
 ---
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-h1 { text-align: center; }
-
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  margin: 20px auto;
-  max-width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: opacity 0.2s;
-}
-.screenshot-img:hover {
-  opacity: 0.95;
-}
-</style>
-</div>
 
 # Advanced AI Prompting: Ultimate Control Over Your Metadata
 
@@ -63,8 +37,8 @@ Because every AI engine behaves differently, ArtushVision AI allows you to save 
 ## 2. Dynamic Context Injection (Variables)
 An AI model can't guess what camera you used or where a mountain is located just by looking at a pixel grid. ArtushVision AI solves this by injecting rich, dynamic metadata directly into your prompt before it reaches the AI.
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/variables.webp" target="_blank" rel="noopener noreferrer" class="screenshot-link" style="max-width: 800px; margin: 20px 0;">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/variables.webp" alt="Table of available technical and contextual AI variables in ArtushVision AI" style="width: 100%; max-width: 800px;" class="screenshot-img" loading="lazy" />
+<a href="/docs/images/variables.webp" target="_blank" rel="noopener noreferrer" class="screenshot-link" style="max-width: 800px; margin: 20px 0;">
+  <img src="/docs/images/variables.webp" alt="Table of available technical and contextual AI variables in ArtushVision AI" style="width: 100%; max-width: 800px;" class="screenshot-img" loading="lazy" />
 </a>
 <div style="height: 15px;"></div>
 
@@ -88,8 +62,9 @@ Never get rejected for hallucinated locations again.
 | :--- | :--- | :--- |
 | `{city}` & `{country}` | City and Country separately. | "Generate title: [Subject] in {city}, {country}." |
 | `{loc_hint}` | Location from reverse geocoding. | City, State |
+| `{nearby_landmarks}` | Automatically discovered nearby landmarks, monuments, and notable places from GPS coordinates. | Charles Bridge, Prague Castle, Old Town |
 | `{gps_raw}` | Raw numerical coordinates. | 50.08, 14.43 |
-| `{maps_link}` | Link to Google Maps. | http://googleusercontent.com/maps... |
+| `{maps_link}` | Link to Google Maps. | https://maps.google.com/?q=50.08,14.43 |
 
 **2. Loaded from text IPTC/XMP metadata (e.g., entered manually or by Lightroom/digiKam):**
 
@@ -178,15 +153,16 @@ Build a library of specialized workflows to switch between different project typ
 * **JSON Profiles:** Save your prompts as individual .json profiles (e.g., "Wildlife Editorial", "Standard Microstock", "Instagram Reel Generator").
 * **One-Click Switching:** Change your active profile in the main grid depending on the batch of photos currently being processed.
 * **Category Matrix Integration:** Use the `{allowed_categories}` variable to force the AI to select exactly the categories required by your target stock agencies via the Category Matrix.
+* **Safe Prompt Updates:** Upgrading ArtushVision AI preserves your custom prompt profiles and selected AI models while keeping built-in default templates safely up to date.
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/prompt-editor-gear.webp" target="_blank" rel="noopener noreferrer" class="screenshot-link" style="max-width: 800px; margin: 20px 0;">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/prompt-editor-gear.webp" alt="ArtushVision AI - AI prompt Editor Button" style="width: 800px;" class="screenshot-img" loading="lazy" />
+<a href="/docs/images/prompt-editor-gear.webp" target="_blank" rel="noopener noreferrer" class="screenshot-link" style="max-width: 800px; margin: 20px 0;">
+  <img src="/docs/images/prompt-editor-gear.webp" alt="ArtushVision AI - AI prompt Editor Button" style="width: 800px;" class="screenshot-img" loading="lazy" />
 </a>
 <div style="height: 15px;"></div>
 
 **Prompt Editor for Hybrid AI** (Two steps, Local Vision AI and Cloud AI text)
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/local-vision-cloud-text-prompt-editor.webp" target="_blank" rel="noopener noreferrer" class="screenshot-link">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/local-vision-cloud-text-prompt-editor.webp" alt="ArtushVision AI - Prompt Editor interface for Hybrid and Two-Step Local AI" width="100%" class="screenshot-img" loading="lazy" />
+<a href="/docs/images/local-vision-cloud-text-prompt-editor.webp" target="_blank" rel="noopener noreferrer" class="screenshot-link">
+  <img src="/docs/images/local-vision-cloud-text-prompt-editor.webp" alt="ArtushVision AI - Prompt Editor interface for Hybrid and Two-Step Local AI" width="100%" class="screenshot-img" loading="lazy" />
 </a>
 
 ---
@@ -230,40 +206,3 @@ Search the documentation pages directly or jump back to the main [Complete Docum
 ---
 
 *ArtushVision AI - Stability and precision for professional photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

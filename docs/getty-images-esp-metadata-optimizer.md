@@ -2,146 +2,6 @@
 title: "Getty Images ESP Keywords & Metadata Optimizer"
 description: "Master the Getty Images ESP Controlled Vocabulary. Learn how to use the Master Dictionary, AI Resolver, and automated keyword translation."
 ---
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-h1 { text-align: center; }
-
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  margin: 20px auto;
-  max-width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: opacity 0.2s;
-}
-.screenshot-img:hover {
-  opacity: 0.95;
-}
-
-/* GitHub Téma vyhledávacího komponentu (Světlý i Tmavý režim) */
-#flex-search-container {
-  max-width: 500px;
-  margin: 25px auto;
-  position: relative;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
-
-#flex-search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
-  border: 1px solid #d0d7de;
-  background-color: #f6f8fa;
-  color: #24292f;
-}
-
-#flex-search-input::placeholder {
-  color: #57606a;
-  opacity: 1;
-}
-
-#flex-search-input:focus {
-  outline: none;
-  background-color: #ffffff;
-  border-color: #0969da;
-  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
-}
-
-#flex-results-container {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  border-radius: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 8px 0 0 0;
-  z-index: 100;
-  max-height: 300px;
-  overflow-y: auto;
-  display: none;
-  background-color: #ffffff;
-  border: 1px solid #d0d7de;
-  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-}
-
-#flex-results-container li {
-  border-bottom: 1px solid #d0d7de;
-}
-
-#flex-results-container li:last-child {
-  border-bottom: none;
-}
-
-#flex-results-container li a {
-  display: block;
-  padding: 12px 16px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: #24292f;
-  transition: background-color 0.1s, color 0.1s;
-}
-
-#flex-results-container li a:hover {
-  background-color: #0969da;
-  color: #ffffff;
-}
-
-#flex-results-container .no-results-msg {
-  padding: 12px 16px;
-  color: #57606a;
-  font-style: italic;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  #flex-search-input {
-    border: 1px solid #30363d;
-    background-color: #0d1117;
-    color: #c9d1d9;
-  }
-  #flex-search-input::placeholder {
-    color: #8b949e;
-  }
-  #flex-search-input:focus {
-    border-color: #58a6ff;
-    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
-  }
-  #flex-results-container {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
-  }
-  #flex-results-container li {
-    border-bottom: 1px solid #21262d;
-  }
-  #flex-results-container li a {
-    color: #c9d1d9;
-  }
-  #flex-results-container li a:hover {
-    background-color: #1f6feb;
-    color: #ffffff;
-  }
-  #flex-results-container .no-results-msg {
-    color: #8b949e;
-  }
-}
-</style>
-</div>
 
 # Getty Images ESP Metadata Optimizer: Master the Controlled Vocabulary
 
@@ -171,7 +31,7 @@ ArtushVision AI includes a massive, local **Master Dictionary** specifically bui
 
 * **Automated Keyword Mapping:** Instantly translates standard tags into approved Getty alternatives (e.g., expanding "`Authentic`" into the required `"Real People", "candid", "Real Life", "Natural Pattern", "Auto Post", "Production Filter", "Digital Authentication"` format).
 * **Technical Tag Injection:** Automatically adds required structural tags such as *Horizontal/Vertical*, *Photography*, or *No People* that Getty requires for **commercial searchability**.
-* **Non-Destructive Safety:** Your original metadata remains completely untouched and safe. All Getty-optimized terms, titles, and descriptions are stored in dedicated, custom `XMP-getty` fields directly within the files, allowing this data to be instantly recalled or reloaded at any time.
+* **Non-Destructive Safety:** Your original metadata remains completely untouched and safe. All Getty-optimized terms, titles, and descriptions are stored in dedicated, non-destructive XMP metadata directly within the files, allowing this data to be instantly recalled or reloaded at any time.
 
 ---
 
@@ -200,9 +60,9 @@ The main dashboard displays your original keywords side-by-side with the optimiz
 
 When you open the **Interactive Resolver**, you are presented with an advanced dual-panel layout designed for rapid inline validation and micro-management of your **batch metadata**.
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/interactive-resolver-dashboard.webp" target="_blank" class="screenshot-link">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/interactive-resolver-dashboard.webp" alt="ArtushVision AI - The Interactive AI Resolver Dashboard for Getty Metadata" width="100%" class="screenshot-img">
-</a>  
+<a href="images/getty-resolver-stamp-mode.webp" target="_blank" class="screenshot-link" title="Enlarge ArtushVision AI Getty Resolver Quick Stamp Mode">
+  <img src="images/getty-resolver-stamp-mode.webp" alt="ArtushVision AI - Getty Interactive Resolver in Quick Stamp / Assign Mode with + All, - All, and Done (Esc) controls" width="100%" class="screenshot-img" loading="lazy">
+</a>
 
 ### Interactive Table & Color-Coded Terms
 
@@ -216,8 +76,10 @@ The main table displays your original keywords on the left and the corresponding
 
 **Interaction & Shortcuts**:
    * **Manual Selection**: Click any active colored bubble to check/uncheck it.
+   * **Quick Stamp Mode (`Ctrl + Click` on a chip)**: Enter click-to-assign mode for any Getty term (also available via right-click → *Assign by clicking thumbnails*). Click photo thumbnails to toggle the term on/off rapidly, use **`+ All`** / **`− All`** to apply or remove it across the entire batch, and press **`Esc`** to exit Stamp Mode.
    * **Hover Context Visualizer**: Hover your mouse over any chip to instantly highlight the photo thumbnails it is currently assigned to (or can be assigned to).
-   * **Drag & Drop (Assign & Remove)**: Grab a chip and drop it directly onto a photo thumbnail to instantly assign it. To **remove** it from that photo, hold **Alt** or **Shift** while dropping the chip.
+   * **Single & Bulk Drag & Drop**: Grab a chip and drop it onto a photo thumbnail to assign it—or select multiple thumbnails first (`Ctrl + Click` / `Shift + Click`) and drop onto any selected thumbnail to assign the term to the entire selection at once. Hold **Alt** or **Shift** while dropping to **remove** the term instead.
+   * **Chip Context Menu (Right-Click)**: Right-click any term chip to enter Stamp Mode, quickly assign or remove the term across selected photos or the whole batch, or block it in your Personalization Blacklist.
    * **Undo/Redo**: Use `Ctrl+Z` and `Ctrl+Y` to safely step backward or forward through your edits.
 
 ---
@@ -226,8 +88,8 @@ The main table displays your original keywords on the left and the corresponding
 
 The bottom control panel is organized into two horizontal rows for efficient access:
 
-<a href="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/control-panel-element-breakdown.webp" target="_blank" class="screenshot-link">
-  <img src="https://raw.githubusercontent.com/Artushfoto/ArtushVision-AI/main/docs/images/control-panel-element-breakdown.webp" alt="ArtushVision AI - Resolver Control Panel Element Breakdown" width="100%" class="screenshot-img">
+<a href="/docs/images/control-panel-element-breakdown.webp" target="_blank" class="screenshot-link">
+  <img src="/docs/images/control-panel-element-breakdown.webp" alt="ArtushVision AI - Resolver Control Panel Element Breakdown" width="100%" class="screenshot-img" loading="lazy">
 </a>  
 
 #### Row 1: Cloud AI & UI Settings
@@ -260,7 +122,7 @@ At the top of the window, you'll see thumbnails of your selected batch:
   * **Green**: Optimized. All unknown words are resolved, and the photo has between 5 and 50 valid terms.
   * **Red**: Limit Violation. The photo has fewer than 5 or more than 50 terms and needs adjustment.
 * **Filter by Photo (Left-Click)**: Click any thumbnail to instantly filter the table below. It will show *only* the terms associated with that specific photo. Click again to clear the filter.
-* **Multi-Select & Targeted Edits**: Use `Ctrl + Click` to select multiple thumbnails. When one or more thumbnails are selected, **any changes you make in the table below will apply strictly to those selected photos**, leaving the rest of the batch untouched.
+* **Multi-Select & Range Selection**: Use `Ctrl + Click` to pick individual photos or `Shift + Click` to select a continuous range of thumbnails. When one or more thumbnails are selected, **any changes you make in the table below—including bulk Drag & Drop—will apply strictly to those selected photos**, leaving the rest of the batch untouched.
 * **Context Menu (Right-Click)**: Right-click a thumbnail to copy/paste your perfectly mapped Getty terms across multiple photos, or to open the original file.
 
 * **Getty Resolver Hover Highlights**: Hovering your mouse over any Getty term chip in the table dynamically highlights related photo thumbnails in the sidebar:
@@ -315,7 +177,7 @@ Teach ArtushVision AI your specific niche. Any manual keyword associations you m
 * **User Getty Dictionary**: 
   * *Quick Add:* **Right-click** any Original Word in the table and select *"Save 'word' to User Dictionary"*. Next time this word is loaded, it maps to your preferred Getty term automatically.
   * *Management:* Open the manager to manually add, delete, or wipe custom rules.
-* **Personalization Blacklist (Tab 2 - Blocked Terms)**: Instantly block unwanted or repetitive Getty terms via a right-click context menu directly on any `GettyChipButton`. Blacklisted terms are written to `getty_blacklist.json`, stripped from active image memory, and completely filtered out of future processes.
+* **Personalization Blacklist (Tab 2 - Blocked Terms)**: Instantly block unwanted or repetitive Getty terms via a right-click context menu directly on any term chip. Blacklisted terms are saved to your personal blacklist, stripped from the active session, and automatically filtered out of future runs.
 
 <video src="video/getty-user-dictionary.mp4" width="100%" autoplay loop muted playsinline title="ArtushVision AI - Add New Term to User Getty ESP Dictionary">
   ArtushVision AI - Add New Term to User Getty Dictionary.
@@ -340,7 +202,7 @@ Generate a flawlessly formatted spreadsheet ready for the **Getty Images ESP web
 
 ### Option B: Export JPG for Getty (Direct Metadata Embedding)
 Export copies of your actual image files with Getty-optimized metadata embedded directly into the files themselves.
-* **How it works:** Click **Export for Getty...** and select a destination folder. ArtushVision AI creates a folder named `YYYYMMDD-getty` (e.g., `20260624-getty`) and copies the files. It writes the Getty data into standard metadata fields (`XMP-dc`, `IPTC`, `XPKeywords`) and custom `XMP-getty` fields.
+* **How it works:** Click **Export for Getty...** and select a destination folder. ArtushVision AI creates a folder named `YYYYMMDD-getty` (e.g., `20260624-getty`) and copies the files. It writes the Getty data into standard metadata fields (XMP, IPTC, and Windows keywords) along with dedicated non-destructive Getty metadata.
 * **RAW & Video Support:** For JPEGs, data is written directly inside the file headers. For RAW formats and videos, it automatically writes to `.xmp` sidecar files to preserve original file integrity. 
 
 ---
@@ -383,40 +245,3 @@ Search the documentation pages directly or jump back to the main [Complete Docum
 ---
 
 *ArtushVision AI - Stability and precision for professional photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

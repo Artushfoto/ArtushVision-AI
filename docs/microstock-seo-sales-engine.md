@@ -5,7 +5,7 @@ description: "Advanced microstock metadata optimization combining visual AI, mar
 
 # Turn Visual Content into Commercially Focused Microstock Metadata
 
-### Connect visual AI, marketplace search intelligence, and factual verification to discover in-demand keywords and position them where search algorithms look first.
+**Connect visual AI, marketplace search intelligence, and factual verification to discover in-demand keywords and position them where search algorithms look first.**
 
 Most keywording tools simply describe what appears in a photo. But in competitive microstock marketplaces, descriptive tags alone may not fully capture the commercial intent behind buyer searches. Stock platforms use factors such as relevance, keyword order, and search behavior when determining search visibility.
 
@@ -30,7 +30,7 @@ Traditional image recognition identifies physical objects. **Market Intelligence
 | `coffee`, `cup`, `table`, `drink` | `artisan flat white`, `specialty coffee shop`, `morning routine`, `isolated on white` |
 
 <a href="images/market-inteligence/new-commercial-phases.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/new-commercial-phases.webp" alt="ArtushVision Market Intelligence showing recommended buyer-oriented phrases for insertion" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/new-commercial-phases.webp" alt="ArtushVision Market Intelligence showing recommended buyer-oriented phrases for insertion" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -48,7 +48,7 @@ Displays a color-coded indicator directly in the grid for quick at-a-glance vali
 *Tip: A dedicated SEO filter has also been added to the filter panel, allowing you to easily filter and isolate assets by their score level.*
 
 <a href="images/market-inteligence/seo-score-tooltip.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/seo-score-tooltip.webp" alt="ArtushVision Market Intelligence Displays a color-coded indicator directly in the grid for quick at-a-glance validation of your metadata optimization" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/seo-score-tooltip.webp" alt="ArtushVision Market Intelligence Displays a color-coded indicator directly in the grid for quick at-a-glance validation of your metadata optimization" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -136,7 +136,7 @@ The **Keyword Quality (0–100%)** gives you an immediate benchmark of your meta
 ---
 
 <a href="images/market-inteligence/quick-wins.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/quick-wins.webp" alt="ArtushVision Market Intelligence panel displaying Quick Wins and recommended improvements" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/quick-wins.webp" alt="ArtushVision Market Intelligence panel displaying Quick Wins and recommended improvements" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -148,7 +148,7 @@ The **Keyword Quality (0–100%)** gives you an immediate benchmark of your meta
 > The Selling Score is a data-driven metadata analysis benchmark designed to help evaluate commercial readiness. It is not an algorithmic prediction or guarantee of future sales or search rankings.
 
 <a href="images/market-inteligence/commercial-hit-predictor.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/commercial-hit-predictor.webp" alt="ArtushVision Market Intelligence tooltip displaying Commercial Hit Predictor" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/commercial-hit-predictor.webp" alt="ArtushVision Market Intelligence tooltip displaying Commercial Hit Predictor" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -168,7 +168,7 @@ When you start with a concise list of tags and want to expand your metadata with
 * **Non-Destructive Addition:** Approved terms are appended cleanly into your metadata, preserving your existing keyword structure and leaving your top-priority terms intact.
 
 <a href="images/market-inteligence/smart-seo-keyword-expander.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/smart-seo-keyword-expander.webp" alt="ArtushVision Market Intelligence Smart SEO Expander showing focused keyword lists scaled for optimal commercial coverage" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/smart-seo-keyword-expander.webp" alt="ArtushVision Market Intelligence Smart SEO Expander showing focused keyword lists scaled for optimal commercial coverage" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -193,7 +193,7 @@ BROAD DESCRIPTORS (36+ Supplementary Tags)
 ```
 
 <a href="images/market-inteligence/keywords-visual-dividers.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/keywords-visual-dividers.webp" alt="ArtushVision Market Intelligence displaying keyword dividers in Sales and Trend windows" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/keywords-visual-dividers.webp" alt="ArtushVision Market Intelligence displaying keyword dividers in Sales and Trend windows" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -223,7 +223,7 @@ Right Mouse Click on any keyword to open the interactive **Synonyms & Tag Inspec
 Right Mouse Click on → `Keyword`
 
 <a href="images/market-inteligence/coffee-synonyms.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/coffee-synonyms.webp" alt="ArtushVision Market Intelligence window displaying synonyms, buyer-intent autocomplete, and bestseller tag insights" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/coffee-synonyms.webp" alt="ArtushVision Market Intelligence window displaying synonyms, buyer-intent autocomplete, and bestseller tag insights" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -271,7 +271,7 @@ Inaccurate metadata can contribute to submission issues, relevance problems, or 
 #### 🔍 Practical Illustration: Keyword Tooltips
 
 <a href="images/market-inteligence/tooltips.webp" target="_blank" class="screenshot-link">
-  <img src="images/market-inteligence/tooltips.webp" alt="ArtushVision Market Intelligence keyword tooltips examples with taxonomy and GEO confirmation" width="100%" class="screenshot-img">
+  <img src="images/market-inteligence/tooltips.webp" alt="ArtushVision Market Intelligence keyword tooltips examples with taxonomy and GEO confirmation" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -325,40 +325,3 @@ Because marketplace demand and agency search algorithms evolve continuously, Art
 ---
 
 *ArtushVision AI — intelligent metadata optimization for professional photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

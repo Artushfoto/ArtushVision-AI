@@ -1,198 +1,55 @@
 ---
 title: "What's New in ArtushVision AI | Release Notes & Features"
-description: "Discover the latest updates in ArtushVision AI (v1.20). Explore Advanced SEO & Market Intelligence, Selling Score, Bestseller GAP analysis, Ground-Truth Verification, direct MP4 metadata injection, and bulk CSV export."
+description: "Discover ArtushVision AI v2026.1.30: Export for Web (WebP, AVIF, JPEG, PNG), SEO renaming, Getty batch tools, Alamy Supertagger, and agency templates."
 ---
-<div style="display: none;">
-<style>
-header, .page-header, .site-header, footer, .site-footer, .footer { display: none !important; }
-h1 { text-align: center; }
 
-/* Profesionální styl pro klikací screenshoty */
-.screenshot-link {
-  display: block;
-  margin: 24px auto;
-  max-width: 100%;
-  text-decoration: none;
-}
-.screenshot-img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 1px solid #333;
-  border-radius: 8px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-.screenshot-img:hover {
-  opacity: 0.96;
-  transform: translateY(-2px);
-}
-
-/* Badge a alert boxy */
-.update-badge {
-  display: inline-block;
-  background-color: #2ea44f;
-  color: #ffffff;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 4px 10px;
-  border-radius: 20px;
-  margin-bottom: 12px;
-}
-
-.notice-box {
-  background: #f6f8fa;
-  border: 1px solid #d0d7de;
-  border-left: 4px solid #0969da;
-  border-radius: 6px;
-  padding: 14px 18px;
-  margin: 20px 0;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  .notice-box {
-    background: #161b22;
-    border-color: #30363d;
-    border-left-color: #58a6ff;
-    color: #c9d1d9;
-  }
-}
-
-/* GitHub Téma vyhledávacího komponentu (Světlý i Tmavý režim) */
-#flex-search-container {
-  max-width: 500px;
-  margin: 25px auto;
-  position: relative;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-}
-
-#flex-search-input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 14px;
-  line-height: 20px;
-  border-radius: 6px;
-  box-sizing: border-box;
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s, color 0.2s;
-  border: 1px solid #d0d7de;
-  background-color: #f6f8fa;
-  color: #24292f;
-}
-
-#flex-search-input::placeholder {
-  color: #57606a;
-  opacity: 1;
-}
-
-#flex-search-input:focus {
-  outline: none;
-  background-color: #ffffff;
-  border-color: #0969da;
-  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.3);
-}
-
-#flex-results-container {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  border-radius: 6px;
-  list-style: none;
-  padding: 0;
-  margin: 8px 0 0 0;
-  z-index: 100;
-  max-height: 300px;
-  overflow-y: auto;
-  display: none;
-  background-color: #ffffff;
-  border: 1px solid #d0d7de;
-  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-}
-
-#flex-results-container li {
-  border-bottom: 1px solid #d0d7de;
-}
-
-#flex-results-container li:last-child {
-  border-bottom: none;
-}
-
-#flex-results-container li a {
-  display: block;
-  padding: 12px 16px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  color: #24292f;
-  transition: background-color 0.1s, color 0.1s;
-}
-
-#flex-results-container li a:hover {
-  background-color: #0969da;
-  color: #ffffff;
-}
-
-#flex-results-container .no-results-msg {
-  padding: 12px 16px;
-  color: #57606a;
-  font-style: italic;
-  font-size: 14px;
-}
-
-@media (prefers-color-scheme: dark) {
-  #flex-search-input {
-    border: 1px solid #30363d;
-    background-color: #0d1117;
-    color: #c9d1d9;
-  }
-  #flex-search-input::placeholder {
-    color: #8b949e;
-  }
-  #flex-search-input:focus {
-    border-color: #58a6ff;
-    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.3);
-  }
-  #flex-results-container {
-    background-color: #161b22;
-    border: 1px solid #30363d;
-    box-shadow: 0 8px 24px rgba(1, 4, 9, 0.8);
-  }
-  #flex-results-container li {
-    border-bottom: 1px solid #21262d;
-  }
-  #flex-results-container li a {
-    color: #c9d1d9;
-  }
-  #flex-results-container li a:hover {
-    background-color: #1f6feb;
-    color: #ffffff;
-  }
-  #flex-results-container .no-results-msg {
-    color: #8b949e;
-  }
-}
-</style>
-</div>
-
-# What’s New in ArtushVision AI v2026.1.22
+# What’s New in ArtushVision AI v2026.1.30
 
 [← Back to ArtushVision AI Home](https://vision.artushfoto.eu)
 
-## Keywords & AI
+## Web Export & File Renaming
+- **[Export for Web & Format Conversion](/docs/web-export-format-conversion.html):** Added a new export tool for converting images to **WebP**, **JPEG**, **AVIF**, and **PNG** with adjustable quality, resizing for web/blogs, automatic web color conversion, selectable metadata profiles (including an option without GPS), SEO-friendly file naming, subfolder output, and customizable presets.
+- **[SEO File Renaming & Save as Copy](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Improved single-file and batch renaming with a built-in SEO web format option (lowercase, hyphens, clean web filenames), quick variable insertion menus, automatic duplicate numbering, live title preview, and the option to save renamed copies into a subfolder while keeping original files untouched.
+
+## AI, Models & Location Context
+- **Cloud Model Selection Fix:** Fixed an issue where selecting certain OpenRouter models (including free models) reverted back to the default model.
+- **Improved API Credit & Error Handling:** Fixed unexpected credit-limit errors on accounts with sufficient balance and made API error messages clearer.
+- **Enhanced Location & Landmark Context:** Improved location handling and nearby landmark recognition for more accurate keywording results, and fixed occasional city/country ordering issues.
+- **Safe Prompt Updates:** Updating the application now keeps your custom prompts and selected AI models intact while safely updating default templates.
+
+## Getty Resolver
+- **[Faster Batch Term Assignment](/docs/getty-images-esp-metadata-optimizer.html#3-interactive-ai-resolver-dashboard-for-keyword-mapping):** Added quick click-to-assign mode, multi-photo selection, bulk Drag & Drop, and expanded context menu actions for faster keyword assignment across large batches.
+- **Cleanup Fix:** Cancelling edits in Getty Optimizer no longer leaves behind extra temporary files.
+
+## FTP, CSV Templates & Agencies
+- **[Updated Agency Support](/docs/global-stock-distribution-ftp.html#agency-profiles-and-server-groups):** Added and updated built-in FTP presets and CSV templates for major stock agencies (including Canva, 123RF, Magnific/Freepik, Alamy, Motion Elements, Pond5, Depositphotos, Dreamstime, and Envato).
+- **FTP & Export Reliability:** Added a Save option in the FTP dialog, improved SFTP compatibility and error reporting, improved responsiveness after large uploads, and refined CSV export compatibility across agencies.
+
+## Alamy Workflow & Chrome Extension
+- **[Alamy Supertagger & CSV Autofill (Chrome Extension)](/docs/alamy-supertagger.html):** Pair the updated Alamy CSV export and category support with our companion browser extension — **[Alamy Supertagger & CSV Autofill](https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm)** — to automatically fill titles, descriptions, keywords, and categories directly into Alamy Image Manager and instantly mark your top 10 keywords as Supertags without manual clicking.
+
+## Installer, Stability & UI Improvements
+- **Automatic Pre-Update Backup:** The installer now offers an automatic backup of your settings and prompts before upgrading.
+- **Lightroom Workflow & UI Stability:** Improved saving of restored keyword order after Lightroom exports, resolved several stability and layout issues in the Detail and Sales windows, improved Dark/Light theme readability, and updated translations across all 19 languages.
+
+---
+
+## What’s New in ArtushVision AI v2026.1.22
+
+### Keywords & AI
 - **Removed Hardcoded Keyword Filters:** Removed legacy hardcoded filters stripping words like `people` and `person` during AI post-processing and grid updates. Existing keywords (such as tags imported from Lightroom) and newly generated keywords are now preserved without unexpected removals.
 - **Batch Tool Keyword Fix:** Fixed bulk keyword adding and editing in the Batch Tool panel so keyword changes apply reliably across all selected items.
 
-## Getty Resolver
+### Getty Resolver
 - **Getty Resolver & Semantic Optimization Improvements:** Updated the Getty Resolver engine, semantic resolver, table interactions, and batch actions for more accurate term matching, reliable selection state handling, and smoother UI responsiveness.
 
 **🎥 Watch the New Tutorial:**
 **[How to Optimize Keywords for Getty Images & iStock - ArtushVision AI Full Workflow Tutorial](https://www.youtube.com/watch?v=eaSM70dhLKM)**
 
-## FTP Precheck
+### FTP Precheck
 - **Pre-Upload Validation Improvements:** Refined the FTP precheck validation (`FTP Precheck`) that warns about unsaved metadata changes, alphabetical keyword order, metadata limit mismatches, and unreadable files before uploading.
 
-## Small UI Improvements
+### Small UI Improvements
 - **Quick Wins Readability:** Increased the font size in the **Quick Wins** panel for better readability and overall UI polish.
 
 ## What's New in ArtushVision AI v1.21
@@ -471,7 +328,7 @@ You can now reconstruct the exact geographical positions of entire photo session
   Before committing any metadata to your files, all matched photos appear as interactive marker pins along the GPX polyline on Leaflet/Google Maps. Clicking any pin zooms in and displays the filename, timestamp offset, and matching status in a real-time tooltip.
 
   <a href="images/time-sync-in-artushvision-ai.webp" target="_blank" class="screenshot-link">
-  <img src="images/time-sync-in-artushvision-ai.webp" alt="ArtushVision Camera Clock Drift Calculator & Reference Photo Sync" width="100%" class="screenshot-img">
+  <img src="images/time-sync-in-artushvision-ai.webp" alt="ArtushVision Camera Clock Drift Calculator & Reference Photo Sync" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -566,7 +423,7 @@ To protect contributors from costly metadata rejections and search ranking penal
 * **Non-Destructive & Safe:** The pre-check never modifies your files automatically. It presents an actionable summary list of flagged files, allowing you to cancel and fix issues with one click or proceed intentionally.
 
   <a href="images/ftp-guard.webp" target="_blank" class="screenshot-link">
-  <img src="images/ftp-guard.webp" alt="ArtushVision AI Smart FTP Pre-Check & Alphabetical Sorting Guard" width="100%" class="screenshot-img">
+  <img src="images/ftp-guard.webp" alt="ArtushVision AI Smart FTP Pre-Check & Alphabetical Sorting Guard" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -585,7 +442,7 @@ Managing submissions across multiple stock agencies often leads to confusion abo
 * **Streamlined Batch Queueing:** Send remaining files to multiple unsubmitted agencies in one smooth, automated run.
 
   <a href="images/ftp-tracking-manager.webp" target="_blank" class="screenshot-link">
-  <img src="images/ftp-tracking-manager.webp" alt="ArtushVision AI Smart FTP Pre-Check & Alphabetical Sorting Guard" width="100%" class="screenshot-img">
+  <img src="images/ftp-tracking-manager.webp" alt="ArtushVision AI Smart FTP Upload Tracking & Distribution Manager" width="100%" class="screenshot-img" loading="lazy">
 </a>
 <div style="height: 15px;"></div>
 
@@ -685,40 +542,3 @@ Need help or troubleshooting an edge-case file?
 ---
 
 *ArtushVision AI — Stability, precision, and market intelligence for professional photography and video workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>

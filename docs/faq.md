@@ -113,7 +113,7 @@ The Lite version is a fully functional "<a href="/docs/free-trial-limits-and-tes
 ArtushVision AI supports professional standards including:
 </p>
 <ul>
-  <li><b>Images:</b> JPG, RAW (CR2, NEF, ARW, etc.), TIFF, webp, HEIC, WEBP.</li>
+  <li><b>Images:</b> JPG, RAW (CR2, NEF, ARW, etc.), TIFF, WebP, HEIC, AVIF, PNG.</li>
   <li><b>Video:</b> MP4, MOV, AVI, MKV.</li>
 </ul>
 </details>
@@ -168,6 +168,13 @@ Yes. ArtushVision AI writes metadata directly into JPGs or standard XMP sidecars
 </p>
 </details>
 
+<details>
+<summary>Can I export optimized WebP or AVIF images for my website or blog?</summary>
+<p>
+Yes. Use the built-in <a href="/docs/web-export-format-conversion.html">Export for Web &amp; Format Conversion</a> tool to batch convert photos (including RAW and 16-bit TIFF) to <b>WebP, AVIF, JPEG, or PNG</b> with web resizing, automatic sRGB conversion, SEO filenames, reusable presets, and privacy-safe metadata profiles (such as stripping GPS coordinates while keeping your copyright and SEO tags).
+</p>
+</details>
+
 ---
 
 ## Microstock Export & FTP Upload
@@ -183,6 +190,13 @@ Absolutely. The application features a built-in <b>FTP Manager</b>. You can conf
 <summary>Do I have to manually map categories for every single agency?</summary>
 <p>
 No. Thanks to the <b>Category Matrix</b>, you map your image to a "Master Category" once, and the app automatically translates it into the correct specific IDs or subcategories required by Shutterstock, Adobe Stock, Alamy, or MotionElements during the CSV export or FTP upload.
+</p>
+</details>
+
+<details>
+<summary>Can ArtushVision AI help with Alamy Supertags?</summary>
+<p>
+Yes. Export your Alamy CSV directly from ArtushVision AI and pair it with our free <a href="/docs/alamy-supertagger.html">Alamy Supertagger &amp; CSV Autofill</a> Chrome extension to automatically populate titles, descriptions, keywords, and categories inside Alamy Image Manager and mark your top 10 keywords as Supertags with a single click.
 </p>
 </details>
 
@@ -265,40 +279,3 @@ Search the documentation pages directly or jump back to the main [Complete Docum
 ---
 
 *ArtushVision AI - Stability and precision for professional photography workflows.*
-
-<!-- Odložené načtení Google Analytics pro maximální PageSpeed skóre -->
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    let analyticsLoaded = false;
-
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-
-      // 1. Dynamické vložení externího skriptu gtag.js s NOVÝM ID
-      var gtagScript = document.createElement('script');
-      gtagScript.async = true;
-      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KCZWMGZFJ5';
-      document.head.appendChild(gtagScript);
-
-      // 2. Inicializace nastavení Google Analytics s NOVÝM ID
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function(){ dataLayer.push(arguments); }
-      gtag('js', new Date());
-      gtag('config', 'G-KCZWMGZFJ5');
-
-      // 3. Odstranění posluchačů událostí po úspěšném načtení
-      document.removeEventListener('scroll', loadAnalytics);
-      document.removeEventListener('mousemove', loadAnalytics);
-      document.removeEventListener('touchstart', loadAnalytics);
-    }
-
-    // Spuštění při první skutečné interakci uživatele
-    document.addEventListener('scroll', loadAnalytics, { passive: true });
-    document.addEventListener('mousemove', loadAnalytics, { passive: true });
-    document.addEventListener('touchstart', loadAnalytics, { passive: true });
-
-    // Pojistka: Pokud uživatel do 5 sekund nic neudělá, načíst Analytics automaticky
-    setTimeout(loadAnalytics, 5000);
-  });
-</script>
