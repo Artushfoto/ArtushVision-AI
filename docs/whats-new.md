@@ -8,8 +8,8 @@ description: "Discover ArtushVision AI v2026.1.31: Smarter SEO file naming, Drag
 [← Back to ArtushVision AI Home](https://vision.artushfoto.eu)
 
 ## Smarter SEO File Naming
-- **[Smart SEO & AI SEO File Renaming](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Clean up messy camera filenames in one click. **Smart SEO** instantly strips filler words and adds missing city or country context offline for free, while optional **AI SEO (from Description)** creates punchy, descriptive filenames using your active Cloud or Local AI setup (clearly marked as paid API vs. free Local mode). Also available directly inside [Export for Web](/docs/web-export-format-conversion.html) with a new compact preset, live character count, and flexible **Max Width**, **Max Height**, and **Max Width × Height** resizing (preserving aspect ratio without upscaling).
-- **[Undo & Redo for File Renaming (`Ctrl+Z` / `Ctrl+Y`)](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Made a mistake while renaming a single photo or a whole batch? Simply press **`Ctrl+Z`** to safely restore the original filenames (along with matching `.xmp` sidecars and backups) and **`Ctrl+Y`** to redo.
+- **[Smart SEO & AI SEO File Renaming](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Turn messy camera filenames into clean, search-friendly names in one click. **Smart SEO** instantly removes filler words and adds missing city or country context offline for free, while optional **AI SEO (from Description)** creates punchy, descriptive filenames using your active Cloud or Local AI setup (clearly labeled as Cloud vs. free Local mode). Also available directly inside [Export for Web](/docs/web-export-format-conversion.html) with a new compact preset, live character count, and flexible **Max Width**, **Max Height**, and **Max Width × Height** resizing (preserving aspect ratio without upscaling).
+- **[Undo & Redo for File Renaming (`Ctrl+Z` / `Ctrl+Y`)](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Made a mistake while renaming a single photo or a whole batch? Simply press **`Ctrl+Z`** to safely restore the original filenames (along with matching sidecar and backup files) and **`Ctrl+Y`** to redo.
 
 ## Easier Categories & Video Agency Compatibility
 - **[Drag & Drop Category Priority & Live Agency Preview](/docs/category-matrix.html):** Simply drag and drop your selected categories (`1 → 2 → 3`) to put the most relevant one first. Before applying, a live preview shows exactly what will be sent to **Adobe Stock**, **Shutterstock**, and **Dreamstime**.
@@ -21,15 +21,15 @@ description: "Discover ArtushVision AI v2026.1.31: Smarter SEO file naming, Drag
 - **Updated Video CSV Templates (`Getty Photo`, `Getty Video`, `Dreamstime-Video`):** Added a dedicated **Getty Video** export template, renamed **Getty Photo** for clarity, and updated **Dreamstime-Video** to match Dreamstime's current upload format out of the box.
 
 ## GPS Geotagging, Video Metadata & Restoring Shooting Dates
-- **[Flexible Video Metadata Storage (Video + XMP Sidecar)](/docs/metadata-compatibility-and-file-handling.html#native-video-metadata-workflow):** Choose in **Settings** how metadata is saved for **MP4 and MOV** videos: **Video + XMP sidecar (recommended)** so your titles, descriptions, keywords, and GPS work seamlessly across Zoner Photo Studio, Adobe Bridge/Lightroom, and stock agencies at the same time; **Video only** for clean folders without `.xmp` files; or **XMP sidecar only** to keep original video files completely untouched.
+- **[Flexible Video Metadata Saving (Video + XMP)](/docs/metadata-compatibility-and-file-handling.html#native-video-metadata-workflow):** Choose in **Settings** how metadata is saved for **MP4 and MOV** videos: **Video + XMP (recommended)** for seamless compatibility across Zoner Photo Studio, Adobe Lightroom/Bridge, and stock agencies at the same time; **Video only** to keep folders clean without extra `.xmp` files; or **XMP only** to leave your original video files untouched.
 - **[Restore Real Shooting Dates on Edited Videos](/docs/geotagging-photos.html#import-gps-from-reference-photo-or-video-drag--drop):** Video editors often replace the original shooting date with the export date. When you drag a raw camera, GoPro, or drone clip into the GPS Picker, ArtushVision AI can now restore **both GPS and the original shooting date**—or just the date alone while keeping existing GPS untouched. You can also see the file's current date and time right in the footer, type a custom date (`DD.MM.YYYY`, `YYYY-MM-DD`, or `MM/DD/YYYY`), or pick one from the calendar.
 
 ## Smoother Uploads, Cleaner Workspace & Stability
-- **[Smoother Getty AI Resolver on Large Batches](/docs/getty-images-esp-metadata-optimizer.html#3-interactive-ai-resolver-dashboard-for-keyword-mapping):** Fixed freezes when applying AI results to large photo batches, added instant visual progress feedback the moment you click **Resolve with AI**, and prevented accidental double-clicks from triggering overlapping runs.
-- **Faster Upload Status Overview & Legacy Agency Filter:** Easily filter your FTP Upload Status view by selected agencies (including older historical agency names already saved on your files), quickly spot incomplete uploads, clear searches in one click, and resize or maximize the window freely.
-- **More Reliable Secure FTP Uploads:** Improved compatibility for strict FTPS servers when uploading large photo and video batches.
-- **More Reliable Saving on Busy or External Drives:** Large metadata saves now process in smaller, safer chunks with automatic cleanup of leftover temporary files—preventing save timeouts when working on external USB drives, NAS storage, or busy disks.
-- **Consistent SEO Keyword Sorting:** Fixed occasional keyword order shifts between the main Grid, the Sales window, and after restarting the app on photos with local place names or hyphenated terms.
+- **[Smoother Getty AI Resolver on Large Batches](/docs/getty-images-esp-metadata-optimizer.html#3-interactive-ai-resolver-dashboard-for-keyword-mapping):** Fixed freezes when applying AI results to large photo batches, added instant progress feedback the moment you click **Resolve with AI**, and prevented accidental double-clicks from starting duplicate runs.
+- **Faster Upload Status Overview & Legacy Agency Filter:** Easily filter your FTP Upload Status view by selected agencies (including older agency names already recorded on your files), quickly spot incomplete uploads, clear searches in one click, and resize or maximize the window freely.
+- **More Reliable Secure FTP Uploads:** Improved upload stability on secure FTP servers when sending large photo and video batches.
+- **More Reliable Saving on Busy or External Drives:** Saving large batches of photos and videos is now more reliable and resilient on external USB drives, NAS storage, and busy disks.
+- **Consistent SEO Keyword Sorting:** Keyword order now stays consistent across the main grid, the Sales window, and after restarting the app—even for photos with local place names or hyphenated terms.
 - **[Cleaner Main Toolbar](/docs/interface-overview.html#top-toolbar):** Moved the **Metadata backup on save (CSV / XMP / JPG)** options into **Settings** (remembering your preferences across restarts) and added a draggable divider between **Profile** and **AI Hint** so you can widen either field whenever you need.
 - **Licensing & Language Polish:** Updated licensing compatibility for uninterrupted PRO activation and completed missing translations across all 19 languages.
 
@@ -385,19 +385,12 @@ Geotagging multiple photos in bulk is now fast, secure, and non-destructive:
 
 ---
 
-## Deep IPTC/XMP Location Mapping & Lightroom Classic Compatibility
+## Automatic Location Fields & Lightroom Classic Compatibility
 A common frustration among photographers is assigning GPS coordinates only to find that **Adobe Lightroom Classic** leaves text fields (*City, State/Province, Country, ISO Code*) completely blank.
 ### Why Lightroom Doesn't Auto-Fill Location Names from GPS
-Unlike basic map viewers, Lightroom Classic **does not perform reverse geocoding** to auto-populate text fields from raw GPS coordinates. Lightroom requires explicit metadata tags mapped into specific Adobe and IPTC schemas.
+Unlike basic map viewers, Lightroom Classic **does not automatically convert raw GPS coordinates into written place names** inside your photo metadata.
 ### How ArtushVision AI Solves This Automatically
-Whenever you assign GPS coordinates (manually from the map or via GPX tracks), ArtushVision AI automatically queries authoritative geographic databases and embeds the complete standardized hierarchy into both file headers and XMP sidecars:
-| Location Element | Embedded Metadata Standard | Lightroom Field |
-| :--- | :--- | :--- |
-| **City** | `photoshop:City`, `iptc:City` | City |
-| **State / Province** | `photoshop:State`, `iptc:Province-State` | State / Province |
-| **Country** | `photoshop:Country`, `iptc:Country` | Country |
-| **ISO Country Code** | `iptc:Country-PrimaryLocationCode`, `XMP-iptcCore:CountryCode` | ISO Country Code (e.g. `US`, `CZ`) |
-| **Sublocation / POI** | `iptc:Sub-Location`, `XMP-iptcCore:Location` | Sublocation |
+Whenever you assign GPS coordinates (manually from the map or via GPX tracks), ArtushVision AI automatically fills in the full, Lightroom-ready location details—**City, State / Province, Country, Country Code (e.g., `US`, `CZ`), and Sublocation**—so they appear seamlessly in Lightroom Classic, Zoner Photo Studio, and other photo managers.
 > [!TIP]
 > **Lightroom Catalog Refresh:** If you have already imported your photos into Lightroom Classic before tagging them in ArtushVision AI, simply select the images in Lightroom and press **`Ctrl + Alt + Shift + D`** (or choose **Metadata → Read Metadata from File**). All location fields, coordinates, and pins will populate instantly in the Lightroom Metadata and Map modules.
 
@@ -432,13 +425,13 @@ GPS metadata is now fully integrated into ArtushVision AI's customizable CSV eng
 
 Version 1.20 brings native metadata management to stock videographers.
 
-### Lossless MP4 & MOV Direct Injection
+### Lossless MP4 & MOV Metadata Saving
 
-**Lossless Video Metadata**: Write titles, descriptions, copyright, and keywords directly into video containers without **re-encoding**. Supported stock agencies will read them automatically, exactly like photos.
+**Lossless Video Metadata**: Write titles, descriptions, copyright, and keywords directly to your videos without **re-encoding**. Supported stock agencies read them automatically, just like photos.
 
-* **Fast Processing:** Metadata is written without re-rendering the video.
-* **Zero Quality Loss:** Video and audio streams are not re-encoded during metadata injection.
-* **Professional Metadata Support:** Writes supported QuickTime metadata and embedded XMP metadata for professional stock workflows.
+* **Fast Processing:** Metadata is saved quickly without re-rendering the video.
+* **Zero Quality Loss:** Video and audio quality stay 100% untouched.
+* **Broad Compatibility:** Works seamlessly across major photo/video managers and professional stock workflows.
 
 **No CSV Needed:** Some leading stock agencies read metadata directly from video files upon upload, eliminating the need to prepare and upload sidecar CSV sheets. **AdobeStock, qHero Istock Getty ESP, Dreamstime, Pond5**
 
