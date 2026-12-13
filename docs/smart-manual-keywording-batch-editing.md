@@ -53,9 +53,9 @@ When you need to edit 500 photos at once, traditional copy-pasting is too danger
 
 ---
 
-### Smart Metadata Copy & Paste with Opt-in GPS Transfer
+### [Smart Metadata Copy & Paste with Opt-in GPS Transfer](/docs/geotagging-photos.html)
 
-Transferring metadata between images now supports GPS coordinates while strictly preventing accidental location overwrites:
+Transferring metadata between images and videos now supports [GPS coordinates](/docs/geotagging-photos.html) while strictly preventing accidental location overwrites:
 
 * **Clipboard Support (`Ctrl+C` / `Ctrl+V`):**  
   Copying an image (`Ctrl+C` or right-click **`Copy Metadata`**) captures its full metadata payload to the clipboard, including assigned GPS latitude and longitude coordinates.

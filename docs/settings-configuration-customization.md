@@ -43,6 +43,7 @@ Fine-tune how the AI engine interacts with your media, especially when dealing w
 * **Video Frame Logic:** Set the number of keyframes (3 to 20) the internal FFmpeg engine extracts for analysis. More frames provide more context but increase processing time.
 * **Economy Mode (Collage) Configuration:** Enable or disable the automatic stitching of video frames into collages to optimize <a href="/docs/ai-metadata-generation-cloud-local-ollama.html#4-tier-ai-engine-choose-your-processing-path">Cloud AI</a> token usage and reduce costs.
 * **Model Context Limits:** Define the VRAM limits for <a href="/docs/local-ai-model-manager-ollama.html">local Ollama models</a> to ensure the application remains stable based on your specific GPU hardware.
+* **Automatic Metadata Backups (CSV / XMP / JPG):** Choose which backups are created automatically when saving metadata — **CSV** backup (enabled by default on first launch), **XMP** sidecar backup, and original **JPG** backup (`.original`). Your selections are remembered across restarts and remain fully backwards-compatible with existing `config.json` configuration backups.
 
 Go to `Top Menu` → `File` → `Settings` → `Video and RAW`
 
@@ -75,7 +76,9 @@ The CSV Editor is a powerful tool for reverse-engineering agency requirements or
 
 * **Template Mapping:** Load an existing CSV file from any agency, and the application will help you map its columns to ArtushVision AI fields (Title, Keywords, Categories, etc.).
 * **Custom Headers:** Define specific header names required by niche stock agencies or private archives.
-* **Export Presets:** Save your mappings as presets that can be instantly assigned to different FTP servers in the <a href="/docs/global-stock-distribution-ftp.html">Distribution module</a>.
+* **Export Presets:** Save your mappings as presets that can be instantly assigned to different FTP servers in the <a href="/docs/global-stock-distribution-ftp.html">Distribution module</a> (including built-in presets for `Getty Photo`, `Getty Video`, `Dreamstime-Video`, `Envato stock video`, `Pond5`, `Shutterstock`, and more).
+* **Configurable Per-Template Export Limits:** Set optional **Title max**, **Description max**, and **Keywords max** limits (`0 = Off`) per template (with smart agency defaults like Pond5 80 chars or Envato 100 chars). Oversized titles are cleanly shortened at sentence or clause boundaries only inside the exported CSV—your original file metadata is never altered.
+* **Fill Downloaded Agency CSV (Pixta / Motion Elements):** For agencies that require you to download a pre-generated CSV with platform IDs (`file_id`, `Code`, `clipid`) and upload it back, use **File → Fill Downloaded Agency CSV** (or **Export CSV** context menu) to match rows by filename, preserve all original headers, IDs, and quoting (`QUOTE_ALL`), and automatically fill in your metadata.
 
 Go to `Top Menu` → `File` → `Settings` → `CSV Templates`
 
@@ -116,7 +119,7 @@ Go to `Top Menu` → `File` → `Settings` → `Category Mapping Matrix`
 Accurate location data is critical for editorial and travel photography. ArtushVision AI uses real-world map data to prevent AI hallucinations.
 
 * **Map Provider Selection:** Choose between OpenStreetMap or ArcGIS as your primary visual mapping engine.
-* **Reverse Geocoding Logic:** The application automatically translates GPS coordinates into readable City, State, and Country names. This text is then fed to the AI to provide geographical context for keyword generation.
+* **Reverse Geocoding Logic:** The application automatically translates [GPS coordinates](/docs/geotagging-photos.html) (from camera EXIF, manual map assignment, reference files, or GPX tracks) into readable City, State, and Country names. This text is then fed to the AI to provide geographical context for keyword generation. See the full [GPS Geotagging Guide](/docs/geotagging-photos.html).
 * **Language Preferences:** Set the preferred language for location names to ensure consistency in your metadata.
 
 Go to `Top Menu` → `File` → `Settings` → `Map Settings`

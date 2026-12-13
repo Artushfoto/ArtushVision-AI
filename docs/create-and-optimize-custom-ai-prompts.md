@@ -72,7 +72,7 @@ Cloud models (like Gemini 2.5, Claude 3.5 Sonnet) are massive and incredibly sma
 ### 2. Local AI & Hybrid AI (Ollama)
 Small local models (running on your GPU) often struggle to both accurately describe an image *and* format complex JSON simultaneously. ArtushVision solves this by splitting the task into two phases:
 * **Phase 1 (Vision Prompt):** The model only acts as an "eye". It looks at the image and writes a massive, chaotic paragraph of raw text describing everything it sees. **Do not ask for JSON here.**
-* **Phase 2 (Text Prompt):** A language model takes that raw text (injected via the `{local_vision_text}` variable) alongside your GPS/EXIF data, and formats it into the clean, 50-keyword JSON object.
+* **Phase 2 (Text Prompt):** A language model takes that raw text (injected via the `{local_vision_text}` variable) alongside your [GPS](/docs/geotagging-photos.html)/EXIF data, and formats it into the clean, 50-keyword JSON object.
 
 ---
 

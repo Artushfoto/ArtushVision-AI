@@ -169,6 +169,13 @@ Yes. ArtushVision AI writes metadata directly into JPGs or standard XMP sidecars
 </details>
 
 <details>
+<summary>Can I add, edit, or sync GPS coordinates for photos and videos without camera GPS?</summary>
+<p>
+Yes. Use the built-in <a href="/docs/geotagging-photos.html">GPS Geotagging</a> map picker to assign locations manually (with single-file <code>◀ / ▶</code> stepping and a scrollable batch ribbon), drag &amp; drop GPS directly from a reference GoPro/drone/smartphone file, or auto-sync entire shoots from <b>GPX tracks</b> and <b>GoPro GPMF videos</b>. Coordinates are written cleanly to photos, XMP sidecars, and MP4/MOV videos, and are immediately available to the AI keywording engine.
+</p>
+</details>
+
+<details>
 <summary>Can I export optimized WebP or AVIF images for my website or blog?</summary>
 <p>
 Yes. Use the built-in <a href="/docs/web-export-format-conversion.html">Export for Web &amp; Format Conversion</a> tool to batch convert photos (including RAW and 16-bit TIFF) to <b>WebP, AVIF, JPEG, or PNG</b> with web resizing, automatic sRGB conversion, SEO filenames, reusable presets, and privacy-safe metadata profiles (such as stripping GPS coordinates while keeping your copyright and SEO tags).
@@ -182,14 +189,14 @@ Yes. Use the built-in <a href="/docs/web-export-format-conversion.html">Export f
 <details>
 <summary>Can ArtushVision AI upload my photos directly to stock agencies?</summary>
 <p>
-Absolutely. The application features a built-in <b>FTP Manager</b>. You can configure multiple FTP servers (Shutterstock, Adobe Stock, etc.) and upload your finished photos and videos with a single click. It even supports multi-threading and auto-retries for unstable connections.
+Absolutely. The application features a built-in <b><a href="/docs/global-stock-distribution-ftp.html">FTP Manager</a></b>. You can configure multiple FTP servers (Shutterstock, Adobe Stock, Dreamstime, Pond5, Envato, etc.) and upload your finished photos and videos with a single click. It even supports <a href="/docs/global-stock-distribution-ftp.html#per-server-multi-threading-and-auto-retry">multi-threading</a>, auto-retries, and <a href="/docs/global-stock-distribution-ftp.html#dynamic-csv-generation-and-category-mapping">automated CSV generation</a>.
 </p>
 </details>
 
 <details>
 <summary>Do I have to manually map categories for every single agency?</summary>
 <p>
-No. Thanks to the <b>Category Matrix</b>, you map your image to a "Master Category" once, and the app automatically translates it into the correct specific IDs or subcategories required by Shutterstock, Adobe Stock, Alamy, or MotionElements during the CSV export or FTP upload.
+No. Thanks to the <b><a href="/docs/category-matrix.html">Category Matrix</a></b>, you map your image to a "Master Category" once (with <a href="/docs/category-matrix.html#how-to-assign-categories--metadata-properties">Drag &amp; Drop priority ordering</a>), and the app automatically translates it into the correct specific IDs or subcategories required by Shutterstock (Photo &amp; Video), Adobe Stock, Dreamstime, Envato, Alamy, or MotionElements during the CSV export or FTP upload. For agencies that require filling an ID-based CSV (such as Pixta or Motion Elements), use <b><a href="/docs/settings-configuration-customization.html#advanced-csv-template-editor">Fill Downloaded Agency CSV</a></b>.
 </p>
 </details>
 
@@ -207,21 +214,21 @@ Yes. Export your Alamy CSV directly from ArtushVision AI and pair it with our fr
 <details>
 <summary>What happens if the AI makes a mistake? Can I undo changes?</summary>
 <p>
-You are completely safe. First, the grid editor supports full <b>Undo/Redo (Ctrl+Z)</b>. Second, the software features a robust backup system: it can generate full CSV backups, save original JPG files with a <code>.original</code> extension, or write safely into separate <code>.xmp</code> sidecar files for your RAW images.
+You are completely safe. First, the grid editor supports full <b>Undo/Redo (Ctrl+Z)</b> and <a href="/docs/metadata-compatibility-and-file-handling.html#seamless-integration-with-adobe-lightroom-and-other-managers">one-click keyword order restoration</a>. Second, the software features a robust <a href="/docs/settings-configuration-customization.html#ai-and-video-tuning">Metadata Backup on Save</a> system: it can generate full CSV backups, save original JPG files with a <code>.original</code> extension, or write safely into separate <a href="/docs/metadata-compatibility-and-file-handling.html#file-handling-and-xmp-sidecar-strategy">.xmp sidecar files</a> for your RAW images and videos.
 </p>
 </details>
 
 <details>
 <summary>Do I need to install ExifTool or FFmpeg manually?</summary>
 <p>
-No, ArtushVision AI comes pre-bundled with local versions of both ExifTool (for metadata writing) and FFmpeg (for video frame extraction). It works out of the box, though you can point it to custom installations in the Settings if you prefer.
+No, ArtushVision AI comes pre-bundled with local versions of both ExifTool (for metadata writing) and FFmpeg (for video frame extraction). It works out of the box, though you can point it to custom installations in <a href="/docs/settings-configuration-customization.html">Settings</a> if you prefer.
 </p>
 </details>
 
 <details>
 <summary>Can I generate keywords in languages other than English?</summary>
 <p>
-The application natively focuses on English, as it is the strict standard for global microstock agencies. However, the UI features built-in translation tooltips, an interactive synonym finder, and multilingual spellcheck. You can also customize your AI prompts to output text in your native language for personal or local archiving.
+The application natively focuses on English, as it is the strict standard for global microstock agencies. However, the UI features built-in translation tooltips, an <a href="/docs/smart-manual-keywording-batch-editing.html#interactive-synonym-explorer">interactive synonym finder</a>, and <a href="/docs/smart-manual-keywording-batch-editing.html#multi-language-spellcheck-and-auto-corrections">multilingual spellcheck</a>. You can also <a href="/docs/create-and-optimize-custom-ai-prompts.html">customize your AI prompts</a> to output text in your native language for personal or local archiving.
 </p>
 </details>
 

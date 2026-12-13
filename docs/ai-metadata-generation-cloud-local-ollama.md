@@ -177,7 +177,7 @@ However, these samples are just the beginning. The true power of the software li
 Generic AI tools produce generic metadata. ArtushVision AI injects technical background context into every prompt to ensure specific and accurate results.
 
 * **[Global AI Hint:](/docs/advanced-ai-prompting-profiles-variables.html#basic-and-contextual-variables)** Input a specific fact—such as a Latin species name or a client's name—into the Global Hint field. The AI treats this as an absolute fact and prioritizes it in the generated metadata.
-* **[Smart Geolocation:](/docs/settings-configuration-customization.html#maps-and-reverse-geocoding)** GPS coordinates are translated via OpenStreetMap or ArcGIS into City and Country names, allowing the AI to include specific location context automatically.
+* **[Smart Geolocation & GPS Geotagging:](/docs/geotagging-photos.html)** GPS coordinates (from camera EXIF or [assigned manually / via GPX & GoPro files](/docs/geotagging-photos.html)) are translated via OpenStreetMap or ArcGIS into City, Country, and nearby landmarks ([Map Settings](/docs/settings-configuration-customization.html#maps-and-reverse-geocoding)), allowing the AI to include specific location context automatically.
 * **[Technical EXIF Injection:](/docs/advanced-ai-prompting-profiles-variables.html#technical--exif-parameters)** The AI is informed of the camera model, lens settings, and exposure data (e.g., DJI Mavic 3, f/2.8, ISO 100). It uses this to add relevant tags like drone photography or shallow depth of field.
 * **[Category Matrix Integration:](/docs/settings-configuration-customization.html#the-category-matrix)** The engine ensures generated keywords align with your selected commercial Master Categories.
 

@@ -54,7 +54,7 @@ Save time on recurring publishing tasks by choosing one of the ready-to-use pres
   * **AVIF (`.avif`):** Ultra-compact next-generation web format for maximum page speed.
   * **PNG (`.png`):** Lossless output for crisp graphics and archival web assets.
 * **Quality & Lossless Control:** Fine-tune compression quality from `1%` to `100%`, or enable **Lossless** mode when zero compression artifacts are required.
-* **Max Long Edge Resizing:** Keep the original resolution or resize smoothly to standard web sizes (`2560 px`, `2048 px`, `1920 px Full HD`, `1600 px Blog`, `1200 px Web`, `800 px`, or any **Custom** pixel size).
+* **Flexible Resizing (Long Edge, Max Width, Max Height, or Max Width × Height):** Keep the original resolution or resize smoothly to standard long-edge web sizes (`2560 px`, `2048 px`, `1920 px Full HD`, `1600 px Blog`, `1200 px Web`, `800 px`, **Custom long edge**), or choose **Max width**, **Max height**, or **Max width × height** (default `1600 × 1200 px`) to fit images cleanly within a bounding box while preserving aspect ratio and never upscaling smaller photos.
 * **Automatic sRGB Conversion:** Automatically converts wide-gamut images to the standard **sRGB** color profile so your photos look consistent across all web browsers.
 * **RAW & 16-bit TIFF Support:** Export web-ready copies directly from RAW camera files and high-bit-depth TIFFs without intermediate manual conversion.
 
@@ -74,11 +74,13 @@ Control exactly what information stays embedded inside your exported web files:
 
 Turn generic camera filenames like `DSC_4821.NEF` into search-friendly web URLs automatically during export:
 
+* **Smart SEO Filename (compact, no filler + location):** Locally strips stop-words and stock filler phrases from your Title/Description and automatically enriches missing city, landmark, or country context from Description or GEO metadata (e.g., `iguazu-falls-powerful-waterfall-turbulent-water-argentina.webp`)—instant, offline, and free.
+* **AI SEO Filename (from Description):** Click **`AI SEO (Description)`** inside the export dialog to generate punchy 4–6 word SEO filenames from Description + Title using your currently configured AI engine (**Cloud OpenRouter**, **Hybrid**, or **Local / Enhanced Local Ollama**). Generated slugs are cached in memory for the session and shared with Batch Rename.
 * **SEO Web Filename from Title:** Converts your photo title into clean lowercase, hyphen-separated ASCII filenames (e.g., `sunset-over-alpine-lake.webp`) with an optional **Max length** limit (default `70` characters).
 * **Keep Original Filename:** Preserves the original base name with the new format extension.
-* **Custom Pattern:** Build your own naming structure using dynamic variables from the `{ } ▾` menu (such as `{TITLE}`, `{SEO_TITLE}`, `{ORIG}`, `{N}`, `{C}`, `{YYYY}-{MM}-{DD}`) with an optional **SEO format** toggle.
+* **Custom Pattern:** Build your own naming structure using dynamic variables from the `{ } ▾` menu (such as `{SMART_SEO}`, `{AI_SLUG}`, `{TITLE}`, `{SEO_TITLE}`, `{DESC}`, `{SEO_DESC}`, `{ORIG}`, `{C}`, `{YYYY}-{MM}-{DD}`) with an optional **SEO format** toggle.
 * **Flexible Destination:** Export into a **Subfolder inside the original folder** (default `Web_Export`), a **Custom folder**, or the **Same folder as original**.
-* **Live Preview & Duplicate Protection:** Review the exact output path and filename before starting the export. Duplicate filenames are numbered automatically so existing files are never accidentally overwritten.
+* **Live Preview & Duplicate Protection:** Review the exact output path, filename, and character count before starting the export. Duplicate filenames are numbered automatically so existing files are never accidentally overwritten.
 
 ---
 

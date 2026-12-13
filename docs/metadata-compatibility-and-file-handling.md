@@ -104,7 +104,7 @@ A common frustration among photographers is assigning GPS coordinates only to fi
 ### Why Lightroom Doesn't Auto-Fill Location Names from GPS
 Unlike basic map viewers, Lightroom Classic **does not perform reverse geocoding** to auto-populate text fields from raw GPS coordinates. Lightroom requires explicit metadata tags mapped into specific Adobe and IPTC schemas.
 ### How ArtushVision AI Solves This Automatically
-Whenever you assign GPS coordinates (manually from the map or via GPX tracks), ArtushVision AI automatically queries authoritative geographic databases and embeds the complete standardized hierarchy into both file headers and XMP sidecars:
+Whenever you [assign GPS coordinates](/docs/geotagging-photos.html) (manually on the map, by dragging a reference photo/video, or via GPX / GoPro tracks), ArtushVision AI automatically queries authoritative geographic databases and embeds the complete standardized hierarchy into photo headers, XMP sidecars, and MP4/MOV video XMP packets:
 | Location Element | Embedded Metadata Standard | Lightroom Field |
 | :--- | :--- | :--- |
 | **City** | `photoshop:City`, `iptc:City` | City |

@@ -265,7 +265,7 @@ Every tag is evaluated with an intuitive verdict badge, giving you instant insig
 
 Inaccurate metadata can contribute to submission issues, relevance problems, or unwanted search results. ArtushVision AI includes built-in verification safeguards:
 
-* **📍 Geographic GPS Verification:** Cross-checks camera GPS coordinates against geographic reference data to confirm countries, regions, and landmarks—helping prevent incorrect geographic associations and conflicting locations.
+* **📍 [Geographic GPS Verification](/docs/geotagging-photos.html):** Cross-checks camera or manually assigned [GPS coordinates](/docs/geotagging-photos.html) against geographic reference data to confirm countries, regions, and landmarks—helping prevent incorrect geographic associations and conflicting locations.
 * **🧬 Taxonomic & Biological Safeguards:** Validates scientific Latin binomials and common names against biological taxonomy references, protecting against cross-species confusion and helping distinguish valid scientific names from misspelled or invalid terms.
 
 #### 🔍 Practical Illustration: Keyword Tooltips

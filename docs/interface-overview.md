@@ -13,14 +13,13 @@ Instead of hiding data in complex side panels, **ArtushVision AI** displays the 
 
 ## Top Toolbar
 This bar provides basic application control and triggers **AI metadata operations**:
-*   **Profile:** Select an AI profile (e.g., *Standard Stock Photography*). This defines the instructions given to the AI. Click the Gear icon ⚙️ button to open the Profile Editor.
-*   **[Absolute Priority AI Hint:](/docs/advanced-ai-prompting-profiles-variables.html#basic-and-contextual-variables)** Treats manual user hints (e.g., Latin names, specific animal species, obscure landmarks, or lesser-known objects) as unquestionable facts. When this hint is provided, the AI completely eliminates hallucinations, bypassing generic assumptions and strictly anchoring its analysis to your verified input. This is exceptionally useful for images lacking GPS data, where pinpointing the exact location or context from the visual alone would otherwise be nearly impossible.
+*   **Profile & Absolute Priority AI Hint (Resizable Split):** Select an AI profile (e.g., *Standard Stock Photography*) to define the instructions given to the AI (click the Gear icon to open the Profile Editor), and enter optional **[Absolute Priority AI Hints](/docs/advanced-ai-prompting-profiles-variables.html#basic-and-contextual-variables)** (e.g., Latin names, specific animal species, obscure landmarks, or lesser-known objects) treated as unquestionable facts to eliminate hallucinations on images lacking GPS data. A draggable divider between the **Profile** dropdown and **AI Hint** input lets you widen either field on demand, and your preferred width ratio is remembered across restarts.
 *   [**Run Cloud AI / Local AI:**](/docs/ai-metadata-generation-cloud-local-ollama.html) The main green (or blue/orange) button to start the AI analysis for the selected photos.
 *   **Columns:** Quickly change the number of columns in the grid. The **Auto** option dynamically adjusts the grid to fit the window size.
 *   **Speed:** Number of concurrent threads for Cloud AI (recommended 5-15). Determines how many photos are analyzed simultaneously.
-*   **Sorting:** Allows you to sort photos by name (A-Z, Z-A) or by date taken (oldest / newest).
+*   **Sorting:** Allows you to sort photos by name (A-Z, Z-A) or by date taken (oldest / newest / modified).
 *   **Flat View:** Displays all photos from all loaded folders in a single continuous list (hides folder separators).
-*   [**Backup (CSV / XMP / JPG):**](/docs/settings-configuration-customization.html#backup-and-data-safety) Quick toggles that determine which metadata backups should be created when saving changes.
+*   *Note:* [**Backup (CSV / XMP / JPG)**](/docs/settings-configuration-customization.html#ai-and-video-tuning) toggles have moved to **File → Settings → Video and RAW** for a cleaner main toolbar; your chosen state is automatically remembered across restarts.
 
 <a href="/docs/images/top-toolbar.webp" target="_blank" class="screenshot-link">
   <img src="/docs/images/top-toolbar.webp" alt="ArtushVision AI Top Toolbar - Profiles and AI Metadata Controls" width="100%" class="screenshot-img" loading="lazy">
@@ -46,7 +45,7 @@ The bottom slide-out bar allows for massive **bulk metadata operations** across 
 *   **Add (+):** Appends the specified text to the beginning, end, or as a new tag to all selected items. *Supports dynamic variables* (e.g., `{DATE}`, `{FOLDER_NAME}`, `{C}` as a counter).
 *   **Remove (-):** Deletes a specific word or phrase from all selected items.
 *   **Replace (⇄):** Opens the text replacement dialog (supports Find Next / Replace All). Can be triggered by `Ctrl+H`.
-*   **Categories:** Allows bulk assignment of up to 3 Master Categories (stock photography categories) to the selected photos.
+*   **Categories:** Allows bulk assignment of up to 3 Master Categories (stock photography categories) with **Drag & Drop priority ordering (`1 → 2 → 3`)** and a live agency mapping preview (Adobe Stock, Shutterstock, Dreamstime).
 *   **Clear All (×):** Completely erases the chosen fields for the selection.
 
 <a href="/docs/images/toolbar-batch-edit.webp" target="_blank" class="screenshot-link">
@@ -65,7 +64,7 @@ Photo cards change their background color based on their current state:
 
 ### File Information Badges
 Micro-badges may appear below the photo thumbnail, indicating file properties:
-*   **GPS:** The file contains GPS coordinates.
+*   **[GPS:](/docs/geotagging-photos.html)** The file contains GPS coordinates.
 *   **XMP:** An XMP sidecar file with metadata exists for this file.
 *   **ORIG:** A backup of the original file exists (from a previous save).
 *   **CSV:** Data for this file is recorded in a CSV backup.
@@ -102,7 +101,7 @@ Right-clicking on a card in the grid opens a context menu:
 *   **Lowercase:** Converts the text in the fields to lowercase letters.
 *   **Rename File (F2):** Supports advanced batch renaming with variables (e.g., `{N}_{C}`).
 *   **Copy / Move / Delete:** System file operations (including moving associated .xmp sidecar files).
-*   **Show EXIF / Map:** Displays detailed technical data or the GPS location on a map.
+*   **[Assign / Edit / Remove GPS & Show EXIF / Map:](/docs/geotagging-photos.html)** Displays detailed technical data or opens the interactive [GPS Geotagging Picker](/docs/geotagging-photos.html) to assign coordinates manually, import GPS from a reference photo/video, sync from GPX/GoPro tracks, or strip GPS data.
 *   **Getty Optimizer / Export CSV:** Advanced export features.
 
 ---

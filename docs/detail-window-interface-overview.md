@@ -42,7 +42,7 @@ This toolbar is used to trigger actions for the currently displayed photo.
 * **Run AI:** The primary button (colored based on the current mode: Cloud/Local/Hybrid) that performs the image analysis and populates the Title, Description, and Keywords fields.
 * **Quick Action Buttons:**
     * **Getty...:** Opens the [Getty Optimizer](/docs/getty-images-esp-metadata-optimizer.html) tool for tag translation and commercial mapping.
-    * **Show on map / Edit GPS:** Opens the photo's location on a map, lets you add or adjust GPS coordinates directly on an interactive picker, or remove GPS data when privacy is required.
+    * **[Show on map / Edit GPS:](/docs/geotagging-photos.html)** Opens the photo's location on a map, lets you add, import from a reference file, or adjust GPS coordinates directly on an interactive picker (with single-file `◀ / ▶` stepping and `Apply & Next ▶`), or remove GPS data when privacy is required.
     * **EXIF data:** Opens a table with a complete list of all raw EXIF/IPTC data.
     * **Web Export:** Opens **[Export for Web / Convert Format](/docs/web-export-format-conversion.html)** directly for the active photo (WebP, AVIF, JPEG, PNG with resizing, sRGB conversion, metadata profiles, and presets).
     * **Restore:** Discards unsaved changes and reloads fresh data from the file on disk (or XMP/CSV backup).
@@ -74,7 +74,7 @@ If the photo contains **GPS coordinates**, a map background is displayed at the 
 * **Instant Loading:** The map utilizes browser rendering engine *pre-warming*. When browsing photos, the map updates smoothly without annoying flickering or delays.
 * **Show/Hide:** The map can be toggled on or hidden using the globe button 🌍 located in the keywords header.
 * **Map Modes:** In the global application settings, you can choose whether you prefer Google Maps or OpenStreetMap as your provider.
-* **Add, Edit, or Remove GPS:** Even if a photo has no embedded coordinates, you can assign or fine-tune its GPS location—or strip GPS coordinates completely—right from the Detail Window.
+* **[Add, Edit, or Remove GPS:](/docs/geotagging-photos.html)** Even if a photo or video has no embedded coordinates, you can assign coordinates on the map, drag & drop a reference GoPro/phone file, sync from a GPX track, or strip GPS coordinates completely right from the Detail Window. See the full [GPS Geotagging Guide](/docs/geotagging-photos.html).
 
 ---
 

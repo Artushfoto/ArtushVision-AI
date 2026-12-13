@@ -1,34 +1,61 @@
 ---
 title: "What's New in ArtushVision AI | Release Notes & Features"
-description: "Discover ArtushVision AI v2026.1.30: Export for Web (WebP, AVIF, JPEG, PNG), SEO renaming, Getty batch tools, Alamy Supertagger, and agency templates."
+description: "Discover ArtushVision AI v2026.1.31: Smarter SEO file naming, Drag & Drop category priority, Fill Downloaded Agency CSV (Pixta & Motion Elements), custom CSV limits, video agency fixes, and restore shooting dates in GPS Picker."
 ---
 
-# What’s New in ArtushVision AI v2026.1.30
+# What’s New in ArtushVision AI v2026.1.31
 
 [← Back to ArtushVision AI Home](https://vision.artushfoto.eu)
 
-## Web Export & File Renaming
+## Smarter SEO File Naming
+- **[Smart SEO & AI SEO File Renaming](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Clean up messy camera filenames in one click. **Smart SEO** instantly strips filler words and adds missing city or country context offline for free, while optional **AI SEO (from Description)** creates punchy, descriptive filenames using your active Cloud or Local AI setup (clearly marked as paid API vs. free Local mode). Also available directly inside [Export for Web](/docs/web-export-format-conversion.html) with a new compact preset, live character count, and flexible **Max Width**, **Max Height**, and **Max Width × Height** resizing (preserving aspect ratio without upscaling).
+- **[Undo & Redo for File Renaming (`Ctrl+Z` / `Ctrl+Y`)](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Made a mistake while renaming a single photo or a whole batch? Simply press **`Ctrl+Z`** to safely restore the original filenames (along with matching `.xmp` sidecars and backups) and **`Ctrl+Y`** to redo.
+
+## Easier Categories & Video Agency Compatibility
+- **[Drag & Drop Category Priority & Live Agency Preview](/docs/category-matrix.html):** Simply drag and drop your selected categories (`1 → 2 → 3`) to put the most relevant one first. Before applying, a live preview shows exactly what will be sent to **Adobe Stock**, **Shutterstock**, and **Dreamstime**.
+- **Hassle-Free Video Categories (Shutterstock & Envato):** Exporting videos to Shutterstock or Envato now automatically uses each agency's valid video categories—no more rejected CSV uploads when a clip uses a photo-only category.
+
+## CSV Export & Agency Workflows
+- **[Fill Downloaded Agency CSV (Pixta, Motion Elements & More)](/docs/settings-configuration-customization.html#advanced-csv-template-editor):** For agencies where you upload clips first and download a CSV containing their asset IDs (such as **Pixta** or **Motion Elements**), simply open the downloaded CSV in ArtushVision AI, review the matched files, and save it ready for upload—your original columns and agency IDs stay intact.
+- **[Custom Export Limits per Agency Template](/docs/settings-configuration-customization.html#advanced-csv-template-editor):** Set maximum Title, Description, or Keyword limits directly inside each CSV template. Long titles are shortened naturally at clean sentence breaks only in the exported CSV, while your original metadata in photos and videos stays untouched (with safe built-in defaults for Pond5, Envato, Dreamstime, Adobe Stock, and Shutterstock).
+- **Updated Video CSV Templates (`Getty Photo`, `Getty Video`, `Dreamstime-Video`):** Added a dedicated **Getty Video** export template, renamed **Getty Photo** for clarity, and updated **Dreamstime-Video** to match Dreamstime's current upload format out of the box.
+
+## GPS Geotagging & Restoring Shooting Dates
+- **[Restore Real Shooting Dates on Edited Videos](/docs/geotagging-photos.html#import-gps-from-reference-photo-or-video-drag--drop):** Video editors often replace the original shooting date with the export date. When you drag a raw camera, GoPro, or drone clip into the GPS Picker, ArtushVision AI can now restore **both GPS and the original shooting date**—or just the date alone while keeping existing GPS untouched. You can also see the file's current date and time right in the footer, type a custom date (`DD.MM.YYYY`, `YYYY-MM-DD`, or `MM/DD/YYYY`), or pick one from the calendar.
+
+## Smoother Uploads, Cleaner Workspace & Stability
+- **[Smoother Getty AI Resolver on Large Batches](/docs/getty-images-esp-metadata-optimizer.html#3-interactive-ai-resolver-dashboard-for-keyword-mapping):** Fixed freezes when applying AI results to large photo batches, added instant visual progress feedback the moment you click **Resolve with AI**, and prevented accidental double-clicks from triggering overlapping runs.
+- **Faster Upload Status Overview:** Easily filter your FTP Upload Status view by selected agencies, quickly spot incomplete uploads, clear searches in one click, and resize or maximize the window freely.
+- **More Reliable Secure FTP Uploads:** Improved compatibility for strict FTPS servers when uploading large video batches.
+- **[Cleaner Main Toolbar](/docs/interface-overview.html#top-toolbar):** Moved the **Metadata backup on save (CSV / XMP / JPG)** options into **Settings** (remembering your preferences across restarts) and added a draggable divider between **Profile** and **AI Hint** so you can widen either field whenever you need.
+- **Licensing & Language Polish:** Updated licensing compatibility for uninterrupted PRO activation.
+
+---
+
+## What’s New in ArtushVision AI v2026.1.30
+
+### Web Export & File Renaming
 - **[Export for Web & Format Conversion](/docs/web-export-format-conversion.html):** Added a new export tool for converting images to **WebP**, **JPEG**, **AVIF**, and **PNG** with adjustable quality, resizing for web/blogs, automatic web color conversion, selectable metadata profiles (including an option without GPS), SEO-friendly file naming, subfolder output, and customizable presets.
 - **[SEO File Renaming & Save as Copy](/docs/batch-operations-metadata-library-management.html#dynamic-batch-file-rename-seo-naming-amp-save-as-copy):** Improved single-file and batch renaming with a built-in SEO web format option (lowercase, hyphens, clean web filenames), quick variable insertion menus, automatic duplicate numbering, live title preview, and the option to save renamed copies into a subfolder while keeping original files untouched.
 
-## AI, Models & Location Context
+### AI, Models & Location Context
 - **Cloud Model Selection Fix:** Fixed an issue where selecting certain OpenRouter models (including free models) reverted back to the default model.
 - **Improved API Credit & Error Handling:** Fixed unexpected credit-limit errors on accounts with sufficient balance and made API error messages clearer.
 - **Enhanced Location & Landmark Context:** Improved location handling and nearby landmark recognition for more accurate keywording results, and fixed occasional city/country ordering issues.
 - **Safe Prompt Updates:** Updating the application now keeps your custom prompts and selected AI models intact while safely updating default templates.
 
-## Getty Resolver
+### Getty Resolver
 - **[Faster Batch Term Assignment](/docs/getty-images-esp-metadata-optimizer.html#3-interactive-ai-resolver-dashboard-for-keyword-mapping):** Added quick click-to-assign mode, multi-photo selection, bulk Drag & Drop, and expanded context menu actions for faster keyword assignment across large batches.
 - **Cleanup Fix:** Cancelling edits in Getty Optimizer no longer leaves behind extra temporary files.
 
-## FTP, CSV Templates & Agencies
+### FTP, CSV Templates & Agencies
 - **[Updated Agency Support](/docs/global-stock-distribution-ftp.html#agency-profiles-and-server-groups):** Added and updated built-in FTP presets and CSV templates for major stock agencies (including Canva, 123RF, Magnific/Freepik, Alamy, Motion Elements, Pond5, Depositphotos, Dreamstime, and Envato).
 - **FTP & Export Reliability:** Added a Save option in the FTP dialog, improved SFTP compatibility and error reporting, improved responsiveness after large uploads, and refined CSV export compatibility across agencies.
 
-## Alamy Workflow & Chrome Extension
+### Alamy Workflow & Chrome Extension
 - **[Alamy Supertagger & CSV Autofill (Chrome Extension)](/docs/alamy-supertagger.html):** Pair the updated Alamy CSV export and category support with our companion browser extension — **[Alamy Supertagger & CSV Autofill](https://chromewebstore.google.com/detail/alamy-supertagger-csv-aut/jfdfhcpmfeamolnbibjdoehepbopihlm)** — to automatically fill titles, descriptions, keywords, and categories directly into Alamy Image Manager and instantly mark your top 10 keywords as Supertags without manual clicking.
 
-## Installer, Stability & UI Improvements
+### Installer, Stability & UI Improvements
 - **Automatic Pre-Update Backup:** The installer now offers an automatic backup of your settings and prompts before upgrading.
 - **Lightroom Workflow & UI Stability:** Improved saving of restored keyword order after Lightroom exports, resolved several stability and layout issues in the Detail and Sales windows, improved Dark/Light theme readability, and updated translations across all 19 languages.
 
