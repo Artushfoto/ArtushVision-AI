@@ -29,9 +29,8 @@ description: "Discover ArtushVision AI v2026.1.31: Smarter SEO file naming, Drag
 - **Faster Upload Status Overview & Legacy Agency Filter:** Easily filter your FTP Upload Status view by selected agencies (including older agency names already recorded on your files), quickly spot incomplete uploads, clear searches in one click, and resize or maximize the window freely.
 - **More Reliable Secure FTP Uploads:** Improved upload stability on secure FTP servers when sending large photo and video batches.
 - **More Reliable Saving on Busy or External Drives:** Saving large batches of photos and videos is now more reliable and resilient on external USB drives, NAS storage, and busy disks.
-- **Consistent SEO Keyword Sorting:** Keyword order now stays consistent across the main grid, the Sales window, and after restarting the app—even for photos with local place names or hyphenated terms.
 - **[Cleaner Main Toolbar](/docs/interface-overview.html#top-toolbar):** Moved the **Metadata backup on save (CSV / XMP / JPG)** options into **Settings** (remembering your preferences across restarts) and added a draggable divider between **Profile** and **AI Hint** so you can widen either field whenever you need.
-- **Licensing & Language Polish:** Updated licensing compatibility for uninterrupted PRO activation and completed missing translations across all 19 languages.
+- **Licensing & Language Polish:** Updated licensing compatibility for uninterrupted PRO activation.
 
 ---
 
