@@ -27,6 +27,14 @@ Version 1.20 brings native metadata management to stock videographers.
 
 **No CSV Needed:** Some leading stock agencies read metadata directly from video files upon upload, eliminating the need to prepare and upload sidecar CSV sheets. **AdobeStock, qHero Istock Getty ESP, Dreamstime, Pond5**
 
+### Flexible Video Metadata Storage Modes (Settings)
+
+In **Settings → Video metadata storage**, you can choose how metadata is saved for **MP4 and MOV** files:
+
+* **Video + XMP sidecar (recommended):** Writes metadata directly into the video file for Adobe and stock agencies **and** simultaneously saves a synchronized `.xmp` sidecar for Zoner Photo Studio and other photo managers.
+* **Video only (no `.xmp`):** Embeds metadata directly into the video file without creating sidecar files—keeps folders clean for Adobe Bridge, Premiere Pro, and stock agencies.
+* **XMP sidecar only:** Saves metadata strictly to an external `.xmp` sidecar file next to the video, leaving the binary video file completely untouched.
+
 ---
 
 ## Core Text Metadata Synchronization
@@ -50,7 +58,7 @@ Every photo management software historically uses slightly different tags for or
 
 ## File Handling and XMP Sidecar Strategy
 
-* **Non-Destructive RAW and Video Metadata:** To guarantee maximum safety of your original data, the application *never* writes directly into RAW files (CR2, NEF, ARW, DNG) or Videos (MP4, MOV). All metadata is safely stored in adjacent `.xmp` sidecar files.
+* **Non-Destructive RAW & Configurable Video Metadata:** To guarantee maximum safety of your original camera RAW files (CR2, NEF, ARW, DNG), the application stores RAW metadata in adjacent `.xmp` sidecar files. For videos (MP4, MOV), you can choose in **Settings** between **Video + XMP sidecar (default)**, **Video only**, or **XMP sidecar only**.
 * **XMP Naming Conventions:** ArtushVision AI fully supports and reads both recognized naming standards: the basic standard (`filename.xmp`) and Adobe Lightroom's extended standard (`filename.CR2.xmp`). When creating a new XMP file, existing EXIF data is automatically copied from the original RAW/Video to prevent technical data loss.
 * **Direct JPG, TIFF, and webp Writing:** Standard image formats receive metadata directly into the file to prevent data fragmentation. If a legacy XMP sidecar already exists for a JPG, the app automatically merges it, renames it, and archives it to prevent future loading collisions. (You can edit these templates in the [Advanced CSV Template Editor](/docs/settings-configuration-customization.html#advanced-csv-template-editor).)
 

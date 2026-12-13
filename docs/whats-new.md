@@ -20,15 +20,18 @@ description: "Discover ArtushVision AI v2026.1.31: Smarter SEO file naming, Drag
 - **[Custom Export Limits per Agency Template](/docs/settings-configuration-customization.html#advanced-csv-template-editor):** Set maximum Title, Description, or Keyword limits directly inside each CSV template. Long titles are shortened naturally at clean sentence breaks only in the exported CSV, while your original metadata in photos and videos stays untouched (with safe built-in defaults for Pond5, Envato, Dreamstime, Adobe Stock, and Shutterstock).
 - **Updated Video CSV Templates (`Getty Photo`, `Getty Video`, `Dreamstime-Video`):** Added a dedicated **Getty Video** export template, renamed **Getty Photo** for clarity, and updated **Dreamstime-Video** to match Dreamstime's current upload format out of the box.
 
-## GPS Geotagging & Restoring Shooting Dates
+## GPS Geotagging, Video Metadata & Restoring Shooting Dates
+- **[Flexible Video Metadata Storage (Video + XMP Sidecar)](/docs/metadata-compatibility-and-file-handling.html#native-video-metadata-workflow):** Choose in **Settings** how metadata is saved for **MP4 and MOV** videos: **Video + XMP sidecar (recommended)** so your titles, descriptions, keywords, and GPS work seamlessly across Zoner Photo Studio, Adobe Bridge/Lightroom, and stock agencies at the same time; **Video only** for clean folders without `.xmp` files; or **XMP sidecar only** to keep original video files completely untouched.
 - **[Restore Real Shooting Dates on Edited Videos](/docs/geotagging-photos.html#import-gps-from-reference-photo-or-video-drag--drop):** Video editors often replace the original shooting date with the export date. When you drag a raw camera, GoPro, or drone clip into the GPS Picker, ArtushVision AI can now restore **both GPS and the original shooting date**—or just the date alone while keeping existing GPS untouched. You can also see the file's current date and time right in the footer, type a custom date (`DD.MM.YYYY`, `YYYY-MM-DD`, or `MM/DD/YYYY`), or pick one from the calendar.
 
 ## Smoother Uploads, Cleaner Workspace & Stability
 - **[Smoother Getty AI Resolver on Large Batches](/docs/getty-images-esp-metadata-optimizer.html#3-interactive-ai-resolver-dashboard-for-keyword-mapping):** Fixed freezes when applying AI results to large photo batches, added instant visual progress feedback the moment you click **Resolve with AI**, and prevented accidental double-clicks from triggering overlapping runs.
-- **Faster Upload Status Overview:** Easily filter your FTP Upload Status view by selected agencies, quickly spot incomplete uploads, clear searches in one click, and resize or maximize the window freely.
-- **More Reliable Secure FTP Uploads:** Improved compatibility for strict FTPS servers when uploading large video batches.
+- **Faster Upload Status Overview & Legacy Agency Filter:** Easily filter your FTP Upload Status view by selected agencies (including older historical agency names already saved on your files), quickly spot incomplete uploads, clear searches in one click, and resize or maximize the window freely.
+- **More Reliable Secure FTP Uploads:** Improved compatibility for strict FTPS servers when uploading large photo and video batches.
+- **More Reliable Saving on Busy or External Drives:** Large metadata saves now process in smaller, safer chunks with automatic cleanup of leftover temporary files—preventing save timeouts when working on external USB drives, NAS storage, or busy disks.
+- **Consistent SEO Keyword Sorting:** Fixed occasional keyword order shifts between the main Grid, the Sales window, and after restarting the app on photos with local place names or hyphenated terms.
 - **[Cleaner Main Toolbar](/docs/interface-overview.html#top-toolbar):** Moved the **Metadata backup on save (CSV / XMP / JPG)** options into **Settings** (remembering your preferences across restarts) and added a draggable divider between **Profile** and **AI Hint** so you can widen either field whenever you need.
-- **Licensing & Language Polish:** Updated licensing compatibility for uninterrupted PRO activation.
+- **Licensing & Language Polish:** Updated licensing compatibility for uninterrupted PRO activation and completed missing translations across all 19 languages.
 
 ---
 
